@@ -1,10 +1,19 @@
-Welcome to the omics-data-management wiki!
+# NOAA Omics Data Management Guide
 
-Contents:
+## Overview
 
-- Background (why data management is necessary, machine-readability, White House Exec. Order, PARR, FAIR)
-- Overview (NOAA data goes to NCEI unless it's too large or another repository is more suitable)
-- Omics Datasets (standards, where to deposit each type)
-- Environmental Data & Metadata (standards, where to deposit each type)
-- Decision Trees
-- External Guides
+Management of data generated in research is critical to ensure the fidelity of the scientific enterprise and the maximum utility of research funding. Omics data management presents additional challenges because of the large datasets, the new and diverse technologies generating those datasets, and the many types of data and environmental data involved.
+
+The main focus of this guide is to help omics users decide which data goes to which repositories (NCEI, NCBI, etc.), and how to deposit their data so that it will be FAIR (findable, accessible, interoperable, and reusable), including following community standards for raw data, processed data, and contextual metadata and environmental data.
+
+## Contents
+
+The wiki is organized into the following pages:
+
+Topic      | Description
+-----------|------------
+Motivation | The advantages of good data management for NOAA's mission, including machine readability and compliance with US Government mandates
+Data Types | Where to submit different types of omics data, aided by decision trees
+Metadata   | Standards, formatting and refining, templates, etc.
+Additional Resources | External guides on how to format metadata, submit raw data to repositories, and submit sequence-based data to OBIS
+
