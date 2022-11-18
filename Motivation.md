@@ -1,12 +1,12 @@
 The advantages of good data management for NOAA's mission, including machine readability and compliance with US Government mandates.
 
-# Why manage data
+## Why manage data
 
 * FAIR data principles
 
-# Machine readability
+## Machine readability
 
-# Government mandates
+## Government mandates
 
 * PARR
 * White House Executive Order (2013)
