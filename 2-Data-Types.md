@@ -7,13 +7,13 @@ Locations of omics data ('big data'), feature observation tables and metadata, a
 DNA reference sequences | GenBank format | NCBI GenBank
 DNA sequence data (amplicon, metagenomic, RAD-Seq) | Raw FASTQ | NCBI SRA
 RNA sequence data (RNA-Seq) | Raw FASTQ | NCBI SRA
-Quantitative PCR data | Tab-delimited text (e.g., TSV, CSV) | NCEI
+Quantitative PCR data | Tab-delimited text | NCEI
 Mass spectrometry data (metabolomics, proteomics) | Raw mass spectra, MZML, MZID | ProteomeXChange, Metabolomics Workbench
-Coral reef data | Tab-delimited text (e.g., TSV, CSV), HDF, or netCDF (less preferable) | CoRIS (via NCEI)
-Feature observation tables and feature metadata | BIOM format (feature observation tables), tab-delimited text (feature metadata) | NCEI (size permitting), Zenodo, or Figshare
+Coral reef data | Tab-delimited text, HDF, or netCDF (less preferable) | CoRIS (via NCEI)
+Feature observation tables and feature metadata | BIOM (HDF5) format (feature observation tables), tab-delimited text (feature metadata) | NCEI (size permitting), Zenodo, or Figshare
 Analysis code | Commented code and Jupyter notebooks | GitHub (optionally archived on Zenodo or FigShare)
 
 Notes on data formats:
 
 * Tab-delimited text files should contain a single row at the top containing column headers. Column headers should be written in camelCase or with_underscores (no spaces) with units included in the column headers.
-* Tab-delimited text files can be created and edited in Microsoft Excel or Google Sheets then exported in tab-separated values (TSV) format.
+* Tab-delimited text files can be created as Microsoft Excel or Google Sheet files, edited, and then saved as tab-delimited text (.txt, Excel) or tab-separated values (.tsv, Sheets), which are the same except for the extension.
