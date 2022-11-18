@@ -1,4 +1,4 @@
-**NOAA Omics Data Management Guide**
+Welcome to the NOAA Omics Data Management Guide
 
 ## Overview
 
