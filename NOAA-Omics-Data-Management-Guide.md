@@ -1,5 +1,3 @@
-# NOAA Omics Data Management Guide
-
 ## Overview
 
 Management of data generated in research is critical to ensure fidelity of the scientific enterprise and maximum utility of research funding. Management of omics data presents additional challenges because of its large datasets, new and diverse technologies generating those datasets, and the many types of data and environmental data involved.
