@@ -1,4 +1,4 @@
-Welcome to the omics-data-management wiki!
+**NOAA Omics Data Management Guide**
 
 ## Overview
 
