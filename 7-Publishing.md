@@ -1,0 +1,1 @@
+Standard language for publications, timing of publishing
