@@ -1,6 +1,6 @@
 ###  Decision Trees for different environmental 'omics data types
 
-* Targeted quantitative surveys (QPCR, ddPCR...)
+* [Targeted quantitative surveys](https://github.com/aomlomics/omics-data-management/wiki/Targeted-quantitative-surveys) (QPCR, ddPCR...)
 * Amplicon Datasets (environmental DNA/RNA, metabarcoding, microbiome/microbial 16S surveys, functional gene surveys, RFLP(?)...)
 * Eukaryote genomics (genome skimming/resequencing, microsatellites, mitochondrial genomes, population genomics...)
 * Eukaryote transcriptomics (RNA-seq)
