@@ -1,13 +1,13 @@
 # Decision Trees for different environmental 'omics data types
 
-Targeted quantitative surveys (QPCR, ddPCR...)
-Amplicon Datasets (environmental DNA/RNA, metabarcoding, microbiome/microbial 16S surveys, functional gene surveys, RFLP(?)...)
-Eukaryote genomics (genome skimming/resequencing, microsatellites, mitochondrial genomes, population genomics...)
-Eukaryote transcriptomics (RNA-seq)
-Microbial (meta)genomics (MAG/SAG, genome assemblies)
-Microbial (meta)transcriptomics (RNA-seq)
-Proteomics/Metabolomics
-Epigenetics (methylation...)
+* Targeted quantitative surveys (QPCR, ddPCR...)
+* Amplicon Datasets (environmental DNA/RNA, metabarcoding, microbiome/microbial 16S surveys, functional gene surveys, RFLP(?)...)
+* Eukaryote genomics (genome skimming/resequencing, microsatellites, mitochondrial genomes, population genomics...)
+* Eukaryote transcriptomics (RNA-seq)
+* Microbial (meta)genomics (MAG/SAG, genome assemblies)
+* Microbial (meta)transcriptomics (RNA-seq)
+* Proteomics/Metabolomics
+* Epigenetics (methylation...)
 
 
 **Table 1.** Suggested formats and destinations repositories for common environmental omics datasets. Please note that, although NOAA's Coral Reef Information System ([CoRIS](https://www.coris.noaa.gov/CoRIS)) is the preferred venue for archiving NOAA-funded coral reef data, all CoRIS submissions are handled by NCEI.
