@@ -2,12 +2,12 @@
 
 * [Targeted quantitative surveys](https://github.com/aomlomics/omics-data-management/wiki/Targeted-quantitative-surveys) (QPCR, ddPCR...)
 * [Amplicon datasets](https://github.com/aomlomics/omics-data-management/wiki/Amplicon-datasets) (environmental DNA/RNA, metabarcoding, microbiome/microbial 16S surveys, functional gene surveys, RFLP(?)...)
-* Eukaryote genomics (genome skimming/resequencing, microsatellites, mitochondrial genomes, population genomics...)
-* Eukaryote transcriptomics (RNA-seq)
-* Microbial (meta)genomics (MAG/SAG, genome assemblies)
-* Microbial (meta)transcriptomics (RNA-seq)
-* Proteomics/Metabolomics
-* Epigenetics (methylation...)
+* [Eukaryote genomics](https://github.com/aomlomics/omics-data-management/wiki/Eukaryote-genomics) (genome skimming/resequencing, microsatellites, mitochondrial genomes, population genomics...)
+* [Eukaryote transcriptomics](https://github.com/aomlomics/omics-data-management/wiki/Eukaryote-transcriptomics) (RNA-seq)
+* [Microbial (meta)genomics](https://github.com/aomlomics/omics-data-management/wiki/Microbial-(meta)genomics) (MAG/SAG, genome assemblies)
+* [Microbial (meta)transcriptomics](https://github.com/aomlomics/omics-data-management/wiki/Microbial-(meta)transcriptomics) (RNA-seq)
+* [Proteomics/Metabolomics](https://github.com/aomlomics/omics-data-management/wiki/Proteomics-Metabolomics)
+* [Epigenetics](https://github.com/aomlomics/omics-data-management/wiki/Epigenetics) (methylation...)
 
 
 ## Examples of destinations for different data types
