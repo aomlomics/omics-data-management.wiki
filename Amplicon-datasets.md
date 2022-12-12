@@ -1,6 +1,6 @@
-#Amplicon datasets
+# Amplicon datasets
 
-##Metadata
+## Metadata
 <details>
 <summary>CTD Ops</summary>
 TEXT
@@ -10,10 +10,10 @@ TEXT
 TEXT
 </details>
 
-##Raw data
+## Raw data
 
 
-##Processed data
+## Processed data
 <details>
 <summary>Feature observation tables</summary>
 TEXT
@@ -24,4 +24,4 @@ TEXT
 </details>
 
 
-##Code
+## Code
