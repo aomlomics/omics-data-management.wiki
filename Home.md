@@ -4,7 +4,9 @@ Welcome to the NOAA Omics Data Management Guide!
 
 Management of data generated in research is critical to ensure fidelity of the scientific enterprise and maximum utility of research funding. Management of omics data presents additional challenges because of its large datasets, new and diverse technologies generating those datasets, and the many types of data and environmental data involved.
 
-The main focus of this guide is to help omics users decide which data goes to which repositories (NCEI, NCBI, etc.), and how to deposit their data so that it will be FAIR (findable, accessible, interoperable, and reusable), including following community standards for raw data, processed data, and contextual metadata and environmental data.
+The motivation of this guide is to facilitate finding the data produced by every omics project and ensuring that it is usable by future researchers.
+
+The focus of this guide is to help omics users decide which data goes to which repositories (NCEI, NCBI, etc.), and how to deposit their data so that it will be FAIR (findable, accessible, interoperable, and reusable), including following community standards for raw data, processed data, and contextual metadata and environmental data.
 
 ## Contents
 
