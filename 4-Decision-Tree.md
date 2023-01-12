@@ -1,4 +1,4 @@
-### Did you generate data that needs to go to NCBI (e.g., FASTQ or FASTA files, *other data types*)?
+#### Did you generate data that needs to go to NCBI (e.g., FASTQ or FASTA files, *other data types*)?
 
 * No: You do not need to submit anything to NCBI.
 * Yes: Log into NCBI and follow these steps:
