@@ -1,16 +1,10 @@
-##  Decision Trees for different environmental 'omics data types
+## Data Types vs. Methods
 
-* [Targeted quantitative surveys](https://github.com/aomlomics/omics-data-management/wiki/Targeted-quantitative-surveys) (QPCR, ddPCR...)
-* [Amplicon datasets](https://github.com/aomlomics/omics-data-management/wiki/Amplicon-datasets) (environmental DNA/RNA, metabarcoding, microbiome/microbial 16S surveys, functional gene surveys, RFLP(?)...)
-* [Eukaryote genomics](https://github.com/aomlomics/omics-data-management/wiki/Eukaryote-genomics) (genome skimming/resequencing, RAD-seq, microsatellites, mitochondrial genomes, population genomics...)
-* [Eukaryote transcriptomics](https://github.com/aomlomics/omics-data-management/wiki/Eukaryote-transcriptomics) (RNA-seq)
-* [Microbial (meta)genomics](https://github.com/aomlomics/omics-data-management/wiki/Microbial-(meta)genomics) (MAG/SAG, genome assemblies)
-* [Microbial (meta)transcriptomics](https://github.com/aomlomics/omics-data-management/wiki/Microbial-(meta)transcriptomics) (RNA-seq)
-* [Proteomics/Metabolomics](https://github.com/aomlomics/omics-data-management/wiki/Proteomics-Metabolomics)
-* [Epigenetics](https://github.com/aomlomics/omics-data-management/wiki/Epigenetics) (methylation...)
+Omics research encompasses diverse methods that produces many types of data, with many methods generating similar kinds of data. To simplify the decision process, here we provide guidance that is both data type-specific (*e.g., Where do I submit DNA sequence data?*) and method-specific (*e.g., Where do I submit metabarcoding sequences, taxonomy tables, and feature tables?*).
 
+## Repositories
 
-## Examples of destinations for different data types
+Recommended destinations for different data types
 
 **Table 1.** Suggested formats and destinations repositories for common environmental omics datasets. Please note that, although NOAA's Coral Reef Information System ([CoRIS](https://www.coris.noaa.gov/CoRIS)) is the preferred venue for archiving NOAA-funded coral reef data, all CoRIS submissions are handled by NCEI.
 
@@ -31,3 +25,14 @@ Notes on data formats:
 
 * Tab-delimited text files should contain a single row at the top containing column headers. Column headers should be written in camelCase or with_underscores (no spaces) with units included in the column headers.
 * Tab-delimited text files can be created as Microsoft Excel or Google Sheet files, edited, and then saved as tab-delimited text (.txt, Excel) or tab-separated values (.tsv, Sheets), which are the same except for the extension.
+
+## Method-specific guidance
+
+* Targeted quantitative surveys (QPCR, ddPCR...)
+* Amplicon datasets (environmental DNA/RNA, metabarcoding, microbiome/microbial 16S surveys, functional gene surveys, RFLP(?)...)
+* Eukaryote genomics (genome skimming/resequencing, RAD-seq, microsatellites, mitochondrial genomes, population genomics...)
+* Eukaryote transcriptomics (RNA-seq)
+* Microbial (meta)genomics (MAG/SAG, genome assemblies)
+* Microbial (meta)transcriptomics (RNA-seq)
+* Proteomics/Metabolomics
+* Epigenetics (methylation...)
