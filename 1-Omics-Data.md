@@ -26,7 +26,11 @@ Notes on data formats:
 * Tab-delimited text files should contain a single row at the top containing column headers. Column headers should be written in camelCase or with_underscores (no spaces) with units included in the column headers.
 * Tab-delimited text files can be created as Microsoft Excel or Google Sheet files, edited, and then saved as tab-delimited text (.txt, Excel) or tab-separated values (.tsv, Sheets), which are the same except for the extension.
 
-## Method-specific guidance
+## Storage & Backup
+
+Best practices for data storage and backup
+
+## Method-specific Guidance
 
 * Targeted quantitative surveys (QPCR, ddPCR...)
 * Amplicon datasets (environmental DNA/RNA, metabarcoding, microbiome/microbial 16S surveys, functional gene surveys, RFLP(?)...)
