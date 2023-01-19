@@ -13,7 +13,7 @@ The focus of this guide is to help omics users decide which data goes to which r
 The wiki is organized into the following pages:
 
 1. **[Omics Data](https://github.com/aomlomics/omics-data-management/wiki/1-Omics-Data)** – How to format, QA/QC, and share omics data (raw, processed, or tabular)
-2. **[Metadata & Environmental Data](https://github.com/aomlomics/omics-data-management/wiki/2-Metadata-Environmental-Data)** – How to format, QA/QC, and share metadata (about environments, samples, or methods) and other non-omics data
+2. **[Metadata & Environmental Data](https://github.com/aomlomics/omics-data-management/wiki/2-Metadata-&-Environmental-Data)** – How to format, QA/QC, and share metadata (about environments, samples, or methods) and other non-omics data
 3. **[FAIR Data Principles](https://github.com/aomlomics/omics-data-management/wiki/3-FAIR-Data-Principles)** – How to standardize and share your your data to be findable, accessible, interoperable, and reusable (FAIR)
 4. **[Decision Trees](https://github.com/aomlomics/omics-data-management/wiki/4-Decision-Trees)** – How to decide which standards and repositories you should use for your data
 
