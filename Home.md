@@ -13,10 +13,10 @@ The focus of this guide is to help omics users decide which data goes to which r
 The wiki is organized into the following pages:
 
 * **Home** – Overview, Contents, Motivation
-* Omics Data – How to format, QA/QC, and share omics data (raw, processed, or tabular)
-* Metadata & Non-omics Data – How to format, QA/QC, and share metadata (environmental, sample, methods) and non-omics data
-* Sharing & Standardization – How to ensure your data are FAIR (findable, accessible, interoperable, and reusable)
-* Decision Trees – How to decide which standards and repositories you should use for your data
+* **Omics Data** – How to format, QA/QC, and share omics data (raw, processed, or tabular)
+* **Metadata & Environmental Data** – How to format, QA/QC, and share metadata (about environments, samples, or methods) and other non-omics data
+* **FAIR Data Principles** – How to standardize and share your your data to be findable, accessible, interoperable, and reusable (FAIR)
+* **Decision Trees** – How to decide which standards and repositories you should use for your data
 
 ## Motivation
 
