@@ -12,17 +12,11 @@ The focus of this guide is to help omics users decide which data goes to which r
 
 The wiki is organized into the following pages:
 
-Topic      | Description
------------|------------
-Motivation | The advantages of good data management for NOAA's mission, including machine readability and compliance with US Government mandates
-Data Types | Where to submit and how to format different types of omics data (decision trees)
-Metadata   | Standards, formatting and refining, templates, etc.
-Quality Control | How to ensure and document data quality
-Storage & Sharing | Where and how to store, share, and transfer datasets, including IT requirements
-Finding | How to find NOAA and other data, and how to make your data findable (keywords, persistent identifiers, cross-listing)
-Publishing | Standard language for publications, timing of publishing
-Additional Topics | Protocol sharing, ...
-Additional Resources | External guides on how to format metadata, submit raw data to repositories, and submit sequence-based data to OBIS
+* **Home** – Overview, Contents, Motivation
+* Omics Data – How to format, QA/QC, and share omics data (raw, processed, or tabular)
+* Metadata & Non-omics Data – How to format, QA/QC, and share metadata (environmental, sample, methods) and non-omics data
+* Sharing & Standardization – How to ensure your data are FAIR (findable, accessible, interoperable, and reusable)
+* Decision Trees – How to decide which standards and repositories you should use for your data
 
 ## Motivation
 
