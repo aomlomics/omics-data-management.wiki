@@ -31,7 +31,17 @@ Notes on data formats:
 
 ## Storage & Backup
 
-Best practices for data storage and backup
+Best practices for storage and backup of 'omics data should ensure that the data files are associated with their metadata and backed up securely.
+
+### Raw data
+
+Upon receipt of raw sequencing data, FASTQ files should be immediately stored in two locations (e.g., a local drive for analyses and on the NOAA Google Drive). The location of these files and their [metadata](https://github.com/aomlomics/omics-data-management/wiki/2-Metadata-&-Environmental-Data) (e.g., file name, associated project, sequence submission date) should be recorded on a Google Spreadsheet. This spreadsheet should be backed up on a regular basis by downloading it as a tab-delimited file and saving to an external drive. 
+
+Storage locations of raw sequence data should have a regularly scheduled backup plan (e.g., RAID on server drives, external backup of Google Drive).
+
+### Intermediate and processed data files
+
+Depending on your 'omics method, you will generate various types of intermediate and final processed files. For files produced by analyses that are computationally or time-intensive (e.g., trimmed FASTQ files, ASVs, assembled RADseq loci), it is a good idea to backup them up in a second location until the project is completed or the files are uploaded to a repository.
 
 ## Method-specific Guidance
 
