@@ -15,14 +15,14 @@ No: Continue to [1b](#1b).
 Yes: You should submit your raw and processed sequence data, as well as required metadata, to [NCBI Gene Expression Omnibus (GEO)](https://www.ncbi.nlm.nih.gov/geo/info/seq.html), which will automatically submit the raw data to NCBI SRA. 
 - Details
 
-**1b. Submit your sequencing data to NCBI SRA.<a name="1b"></a>
+**1b. Submit your sequencing data to NCBI SRA.**<a name="1b"></a>
 Log into NCBI and follow these steps:
   - Create a BioProject for your project. This will produce a webpage that describes your project. All of your project data will be nested within this BioProject.
   - Create a BioSample for each of your samples, nested under your BioProject. Each BioSample is a unique biological sample with associated environmental data. A given BioSample can have multiple data types/files associated with it.
   - more
   -continue on to Question 1c.
 
-**1c. Did you assemble your reads into a transcriptome, genome, or metagenome-assembled genomes (MAGs)?
+**1c. Did you assemble your reads into a transcriptome, genome, or metagenome-assembled genomes (MAGs)?**
 
 No: go to [Question 2](#Q2).
 
