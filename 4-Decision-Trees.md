@@ -1,12 +1,20 @@
 ## Omics Data
 
-**Did you generate omics data that should go to NCBI (e.g., FASTQ or FASTA files, *other data types*)?**
+'Omics data here refers to raw and processed **biological** datasets derived from genomics, metagenomics, metatranscriptomics, proteomics, metabolomics, epigenomics, or high-throughput amplicon sequencing. For small-scale DNA reference sequences or quantitative PCR data, go [here].
 
-* No: You do not need to submit anything to NCBI.
-* Yes: Log into NCBI and follow these steps:
+**1. Do you have high-throughput sequencing reads in FASTQ or FASTA format that should go to NCBI SRA?**
+
+No: You do not need to submit anything to NCBI. Go to [Question 2].
+Yes:
+**2. Do you have functional genomics data (quantitative gene expression from RNA-seq or microarray, ChIP-Seq, HiC-seq, methylation profiling, [see here for full list](https://www.ncbi.nlm.nih.gov/geo/info/faq.html#what))?** 
+
+Log into NCBI and follow these steps:
   - Create a BioProject for your project. This will produce a webpage that describes your project. All of your project data will be nested within this BioProject.
   - Create a BioSample for each of your samples, nested under your BioProject. Each BioSample is a unique biological sample with associated environmental data. A given BioSample can have multiple data types/files associated with it.
   - 
+**1a. 
+
+## DNA reference sequences or qPCR data
 
 ## Metadata and Environmental Data
 
