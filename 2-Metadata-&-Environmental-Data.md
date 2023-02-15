@@ -42,4 +42,15 @@ Environmental metadata should be formatted according to one or more of the follo
 ### Timing of submission
 The suggested deadline for data to be published and accessible in NCEI is one year after the end date of the project for NOAA intramural PIs, two years after the end date of the project for extramural PIs, or before a paper is published using these data (whichever is sooner). This schedule is based on the [OAP Data Management Agreement](https://www.ncei.noaa.gov/products/ocean-acidification-data-stewardship).  
 
-**Point of contact for submissions**: The PI is responsible for working with NCEI to publish the data in a timely manner.
+**Point of contact for submissions**: The PI is responsible for working with NCEI to publish the data in a timely manner.  
+
+## Useful links
+* Metadata guides
+  + [National Microbiome Data Collaborative (NMDC)](https://microbiomedata.org/introduction-to-metadata-and-ontologies/)
+[Earth Microbiome Project (EMP)](https://earthmicrobiome.org/protocols-and-standards/metadata-guide/)
+Metadata standards
+[GSC defined terms](https://www.gensc.org/pages/standards/all-terms.html)
+[Biosample Attributes](https://www.ncbi.nlm.nih.gov/biosample/docs/attributes/)
+[BeBOP-OBON Protocol Collection Template](https://github.com/BeBOP-OBON/0_protocol_collection_template)
+[BeBOP-OBON Minimum Information about an Omics Protocol](https://github.com/BeBOP-OBON/miop)
+[GBWG - Sustainable DarwinCore MIxS Interoperability - TDWG](https://www.tdwg.org/community/gbwg/MIxS/)
