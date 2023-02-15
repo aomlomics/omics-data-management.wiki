@@ -19,7 +19,7 @@ Yes: You should submit your raw and processed sequence data, as well as required
 Log into NCBI and follow these steps:
   - Create a BioProject for your project. This will produce a webpage that describes your project. All of your project data will be nested within this BioProject.
   - Create a BioSample for each of your samples, nested under your BioProject. Each BioSample is a unique biological sample with associated environmental data. A given BioSample can have multiple data types/files associated with it.
-  - more
+  - more. 
   -continue on to Question 1c.
 
 **1c. Did you assemble your reads into a transcriptome, genome, or metagenome-assembled genomes (MAGs)?**
@@ -30,16 +30,16 @@ Yes:
 * RNA transcript assembles should be submitted to NCBI TSA.
   - details
 * Organismal genome assemblies should be submitted to NCBI WGS.
- - details
+  - details
 * MAGs can be submitted to NCBI WGS following their [metagenome guidelines](https://www.ncbi.nlm.nih.gov/genbank/metagenome/). However, if your MAGs are > 95% complete and >5% redundant you may prefer to submit to the DOE/JGI's [Integrated Microbial Genomes (IMG)](https://img.jgi.doe.gov/) repository to obtain gene annotation results, and then submit to NCBI with the IMG gene annotations.
- - details
+  - details
 
 **1d. Do you have feature observation tables? 
 
 No: go to [Question 2](#Q2).
 
 Yes: 
- -  Details on submitting feature data.
+ - Details on submitting feature data.
  - Now go to [Question 2](#Q2).
 
 **2. Do you have mass spectrometry data (metabolomics, proteomics)?**<a name="Q2"></a>
@@ -51,9 +51,16 @@ Yes:
 
 ## DNA reference sequences or qPCR data
 
+**3. Do you have DNA reference sequences ([3a](#3a)) or qPCR quantification data ([3b](#3b))?**
+
+**3a.** Submit your DNA reference sequences to NCBI Genbank.**<a name="3a"></a>
+ - Details. 
+
+**3b.** Submit your qPCR data to NCEI.**<a name="3b"></a>
+
 ## Metadata and Environmental Data
 
-**Did you generate NOAA-related ocean, atmosphere, or climate data that should go to NCEI?**
+**4. Did you generate NOAA-related ocean, atmosphere, or climate data that should go to NCEI?**
 
 * No: Do XXX.
 * Yes: Do XXX.
