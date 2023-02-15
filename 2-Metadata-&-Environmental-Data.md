@@ -20,7 +20,26 @@ A general workflow for transforming and refining metadata:
 
 ## Submitting metadata and environmental data to repositories
 
-### NCEI
+OAR ’Omics projects should make their metadata and non-’omics data (non-“big data”) publicly accessible to the appropriate repositories (also see [Table 1](https://github.com/aomlomics/omics-data-management/wiki/1-Omics-Data#repositories)).
 
+### NCEI
+Send metadata and environmental data to the [National Centers for Environmental Information (NCEI)](https://www.ncei.noaa.gov/), generally excluding ’omics data, as these large datasets should be stored in the relevant [long-term data repository](https://github.com/aomlomics/omics-data-management/wiki/1-Omics-Data#repositories) and linked from NCEI to those records with persistent identifiers. Although NCEI can curate ’omics datasets smaller than 20 GB (i.e., most proteomic and metabolomic datasets), it does not permit the critically important interactive querying feature that is integral to all ’omics-tailored data repositories and so should not be the lone repository for ’omics data. 
+
+### Domain-specific databases 
+
+* Ocean acidification (OA) data generated through the Ocean Acidification Program (OAP) should be submitted to a special section of NCEI, the [Ocean Acidification Data Stewardship (OADS) Project](http://www.nodc.noaa.gov/oceanacidification).  
+* Coral and coral reef data should be sent to NCEI, where it will then be posted on NCEI and referenced/cross-listed by NOAA’s [Coral Reef Information System (CoRIS)](https://www.coris.noaa.gov/).
+* [Earth Science Information Partners (ESIP)](https://www.esipfed.org/esip-endorsed) Biological Data Standards.  
+* [International Organization for Standardization (ISO)](https://www.iso.org/) standards with guidance from NOAA’s [National Geophysical Data Center (NGDC)](https://www.ngdc.noaa.gov/wiki/index.php/MI_Metadata).
 
 ### Metadata standards  
+Environmental metadata should be formatted according to one or more of the following standards: 
+* General ’omics projects: [Genomics Standards Consortium (GSC) Minimum Information about any (x) Sequence (MIxS)](https://gensc.org/mixs/).
+* OAP-funded projects: [Ocean Acidification Data Stewardship (OADS)](https://www.ncei.noaa.gov/products/ocean-acidification-data-stewardship) metadata guidelines.
+* Water samples (AOML standard): [Metadata Guide - Water](https://docs.google.com/document/d/1SHdzxy-Snh0QxIBS1ucXna3oZLHYSxwbXQDBWCneaGA/edit#)
+* Additional guidance from [ENA](https://ena-docs.readthedocs.io/) (European Nucleotide Archive), including [The ENA Metadata Model — ENA Training Modules 1 documentation](https://ena-docs.readthedocs.io/en/latest/submit/general-guide/metadata.html) and [Reporting Missing Values — ENA Training Modules 1 documentation](https://ena-docs.readthedocs.io/en/latest/submit/samples/missing-values.html). 
+
+### Timing of submission
+The suggested deadline for data to be published and accessible in NCEI is one year after the end date of the project for NOAA intramural PIs, two years after the end date of the project for extramural PIs, or before a paper is published using these data (whichever is sooner). This schedule is based on the [OAP Data Management Agreement](https://www.ncei.noaa.gov/products/ocean-acidification-data-stewardship).  
+
+*Point of contact for submissions*: The PI is responsible for working with NCEI to publish the data in a timely manner.
