@@ -28,7 +28,7 @@ No: go to [Question 2](#Q2).
 
 Yes: 
 * RNA transcript assembles should be submitted to NCBI TSA.
- - details
+  - details
 * Organismal genome assemblies should be submitted to NCBI WGS.
  - details
 * MAGs can be submitted to NCBI WGS following their [metagenome guidelines](https://www.ncbi.nlm.nih.gov/genbank/metagenome/). However, if your MAGs are > 95% complete and >5% redundant you may prefer to submit to the DOE/JGI's [Integrated Microbial Genomes (IMG)](https://img.jgi.doe.gov/) repository to obtain gene annotation results, and then submit to NCBI with the IMG gene annotations.
