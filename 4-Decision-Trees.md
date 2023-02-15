@@ -5,8 +5,8 @@
 **1. Do you have high-throughput sequencing reads in FASTQ or FASTA format that should go to NCBI SRA?**
 
 No: You do not need to submit anything to NCBI. Go to [Question 2].
-Yes:
-**2. Do you have functional genomics data (quantitative gene expression from RNA-seq or microarray, ChIP-Seq, HiC-seq, methylation profiling, [see here for full list](https://www.ncbi.nlm.nih.gov/geo/info/faq.html#what))?** 
+Yes:  
+**1a. Do you have functional genomics data (quantitative gene expression from RNA-seq or microarray, ChIP-Seq, HiC-seq, methylation profiling, [see here for full list](https://www.ncbi.nlm.nih.gov/geo/info/faq.html#what))?** 
 
 Log into NCBI and follow these steps:
   - Create a BioProject for your project. This will produce a webpage that describes your project. All of your project data will be nested within this BioProject.
