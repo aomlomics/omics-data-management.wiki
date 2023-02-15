@@ -1,4 +1,4 @@
-## Omics Data {.unlisted .unnumbered}
+## Omics Data 
 
 'Omics data here refers to raw and processed **biological** datasets derived from genomics, metagenomics, metatranscriptomics, proteomics, metabolomics, epigenomics, or high-throughput amplicon sequencing. For small-scale DNA reference sequences or quantitative PCR data, go [here].
 
