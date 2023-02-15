@@ -4,7 +4,7 @@
 
 **1. Do you have high-throughput sequencing reads in FASTQ or FASTA format that should go to NCBI SRA?**
 
-No: You do not need to submit anything to NCBI. Go to [Question 2].
+No: You do not need to submit anything to NCBI. Go to [Question 2](#Q2).
 Yes:  
 **1a. Do you have functional genomics data (quantitative gene expression from RNA-seq or microarray, ChIP-Seq, HiC-seq, methylation profiling, [see here for full list](https://www.ncbi.nlm.nih.gov/geo/info/faq.html#what))?** 
 
@@ -13,6 +13,8 @@ Log into NCBI and follow these steps:
   - Create a BioSample for each of your samples, nested under your BioProject. Each BioSample is a unique biological sample with associated environmental data. A given BioSample can have multiple data types/files associated with it.
   - 
 **1a. 
+
+**2.**<a name="Q2"></a>
 
 ## DNA reference sequences or qPCR data
 
