@@ -20,8 +20,8 @@ RNA transcript assemblies | FASTA or SQN file | [NCBI TSA](https://www.ncbi.nlm.
 Genome assemblies | FASTA or SQN file, optional AGP file to orient scaffolds | [NCBI WGS](https://www.ncbi.nlm.nih.gov/genbank/genomesubmit/)
 Quantitative PCR data | Tab-delimited text | [NCEI](https://www.ncei.noaa.gov/archive)
 Mass spectrometry data (metabolomics, proteomics) | Raw mass spectra, MZML, MZID | ProteomeXChange, Metabolomics Workbench
-Coral reef data | Tab-delimited text, HDF, or netCDF (less preferable) | [CoRIS](https://www.coris.noaa.gov/CoRIS) (via NCEI)
-Feature observation tables and feature metadata | BIOM (HDF5) format (feature observation tables), tab-delimited text (feature metadata) | NCEI (size permitting), Zenodo, or Figshare
+Coral reef data | Tab-delimited text, HDF, or netCDF (less preferable) | [CoRIS](https://www.coris.noaa.gov/CoRIS) (via [NCEI](https://www.ncei.noaa.gov/archive))
+Feature observation tables and feature metadata | BIOM (HDF5) format (feature observation tables), tab-delimited text (feature metadata) | [NCEI](https://www.ncei.noaa.gov/archive) (size permitting), Zenodo, or Figshare
 Analysis code | Commented code and Jupyter notebooks | GitHub (optionally archived on Zenodo or FigShare)
 
 Notes on data formats:
