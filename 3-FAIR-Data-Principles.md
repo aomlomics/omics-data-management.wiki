@@ -5,12 +5,19 @@ The FAIR data principles were defined in the 2016 *Scientific Data* paper [The F
 * Interoperable – Data/metadata should use a formal, accessible, shared, and broadly applicable language for knowledge representation, using vocabularies that follow FAIR principles, and include qualified references to other metadata and/or data.
 * Reusable – Data/metadata are richly described with a plurality of accurate and relevant attributes, are released with a clear and accessible data usage license, are associated with detailed provenance, and meet domain-relevant community standards.
 
+</br>
+
 ## Findable & Accessible
 
 How to find NOAA and other data, and how to make your data findable (keywords, persistent identifiers, cross-listing)
 
 Standard language for publications, timing of publishing
 
+</br>
+
 ## Interoperable & Reusable
 
 Protocols -- fits with interoperable and reusable
+
+</br>
+</br>
