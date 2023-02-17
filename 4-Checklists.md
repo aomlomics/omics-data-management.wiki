@@ -15,7 +15,7 @@ Timeline of steps: use this metadata template (which types of metadata do you ha
 
 ### Environmentally-referenced (surveys, mesocosoms)
 
-#### Targeted quantitative surveys (qPCR, ddPCR...) [ZACK this is very much a work in progress and should involve a full detailed discussion with Ole Shelton, Kim Parsons, and Krista Nichols (this should have been done before attempting to summarize this information)]
+#### Targeted quantitative surveys (qPCR, ddPCR...) [ZACK]
 * **Metadata standard(s) & requirements**
 Currently there are no U.S. based required metadata standards or requirements for qPCR efforts. However, there are a series of best practices and guidelines including, but not limited to:
     1. [Abbot et al. 2021](https://westernregionalpanel.org/wp-content/uploads/2021/04/Canada_eDNAGuidanceDoc.pdf) from the Canadian Science Advisory Secretariat 
