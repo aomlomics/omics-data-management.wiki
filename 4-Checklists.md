@@ -9,7 +9,8 @@ Timeline of steps: use this metadata template (which types of metadata do you ha
 * Data standard(s) & requirements
 * Data example
 * Data repo
-* (Meta)data availability statement
+* Reporting of methods
+* Reporting of (meta)data availability
 
 </br>
 
@@ -72,10 +73,10 @@ Metadata type | Link
     -- | -- 
     Standards data | https://github.com/nwfsc-cb/eDNA-Hake-public/blob/main/Data/qPCR/Hake%20eDNA%202019%20qPCR%20results%202020-01-04%20standards.csv
     qPCR data | https://github.com/nwfsc-cb/eDNA-Hake-public/blob/main/Data/qPCR/Hake%20eDNA%202019%20qPCR%20results%202021-01-04%20results.csv
-   
-   
+
 * **Data repo**
-* **(Meta)data availability statement**
+* *Reporting of methods*
+* *Reporting of (meta)data availability*
 
 #### Amplicon datasets (environmental DNA/RNA, metabarcoding, microbiome/microbial 16S surveys) [LUKE]
 
@@ -118,7 +119,8 @@ https://www.fged.org/projects/minseqe/
 * Data standard(s) & requirements
 * Data example
 * Data repo
-* (Meta)data availability statement
+* Reporting of methods
+* Reporting of (meta)data availability
 
 #### Microbial (meta)transcriptomics (RNA-seq) [LUKE]
 
@@ -157,8 +159,8 @@ Proteomics datasets often are multifaceted and have various types of metadata as
     2. Sequence data is often uploaded to [MassIVE](https://massive.ucsd.edu/ProteoSAFe/static/massive.jsp) 
     3. Other options can be found on the ([ProteomeXchange](https://www.proteomexchange.org/)) website.
 
-* *(Meta)data availability statement*
-
+* *Reporting of methods*
+* *Reporting of (meta)data availability*
 
 #### Metabolomics [RACHAEL]
 
