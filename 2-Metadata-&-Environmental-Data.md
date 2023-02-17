@@ -1,29 +1,54 @@
-Standards, formatting and refining, templates, etc.
+## Metadata repository suggestions
+
+| Project type          | Metadata repositories     | 
+| --------------------- | ------------------------- | 
+| Environmental survey  | [NCEI](https://www.ncei.noaa.gov/archive) & [NCBI](https://www.ncbi.nlm.nih.gov/sra/docs/submit/#accepted-data)               |
+| Mesocosm experiment   | [NCEI](https://www.ncei.noaa.gov/archive) & [NCBI](https://www.ncbi.nlm.nih.gov/sra/docs/submit/#accepted-data)                 |
+| Laboratory experiment | [NCBI](https://www.ncbi.nlm.nih.gov/sra/docs/submit/#accepted-data)                        |
+| Genome/reference sequencing | [NCBI](https://www.ncbi.nlm.nih.gov/sra/docs/submit/#accepted-data)                  |
+| Non-DNA/RNA data (e.g.: metabolomics, proteomics) | Specialized repository and/or [NCEI](https://www.ncei.noaa.gov/archive) (if environmental), [NCBI](https://www.ncbi.nlm.nih.gov/sra/docs/submit/#accepted-data)  |
+
+<!--
+Can we submit metadata to BioSample without sequence data?
+\!-->
+
+</br>
+
 ## Recording metadata
 Planning how and what metadata is recorded in a standardized way from the start of every project will go a long way towards saving time when submitting your data to data repositories, as well as improving overall research reproducibility. Typically, each individual sample is recorded as a row and metadata attributes for each sample are recorded in columns. The specific metadata attributes will vary depending on your 'omics method, but generally the sample metadata should contain the minimum, yet comprehensive information about the physical and chemical conditions of the sample, from collection through sequencing. A (non-comprehensive) list could include sampling environment, molecular lab procedure names, sequencing platform and model (required by NCBI SRA), and data processing steps, and external identifications from additional processing steps, e.g. sample IDs from a sequencing organization. 
 
 Metadata should be collated from primary sources (e.g., paper notes, emails, external collaborators, lab notebooks) and associated with sample IDs as soon as possible after it is generated. Primary sources of metadata should be backed up in case they are needed as a reference later. During this stage, the metadata should be evaluated for potential errors (e.g., incorrect GPS coordinates, missing data) and followed up on with the original data collector.
+</br>
+
 
 ## Refining metadata to a standard
 Standardizing the format of your metadata can both facilitate sharing of your results with others and improve identification of errors within your own metadata. Having a method-specific template Google Sheet or Excel file for metadata that you use across all similar studies can be very helpful. This template should include a second sheet or file with a "data dictionary" defining the desired attribute columns and formats. Refining your metadata to a standard has benefits for internal use, publication, and repository submission. Refined metadata should have the following characteristics:
 1. Standardized: The data in each column should be written in a consistent manner, i.e. in the same format. 
 2. Well-defined attributes: The names of the metadata parameters of each sample should be obvious in definition, with units included if applicable.
 3. Collected metadata should be comprehensive, but not with extraneous or unnecessary attributes.
+</br>
 
-A general workflow for transforming and refining metadata: 
+
+A general workflow for transforming and refining metadata:
 1. Fill in missing metadata: consult cruise/ship notes and other potential sources of unconsolidated information about the samples. For missing data that cannot be filled in, we recommend following the [INSDC standardized missing value reporting language](https://ena-docs.readthedocs.io/en/latest/submit/samples/missing-values.html).
 2. Identify the columns that are present and compare that with those in the data dictionary, given that those are the minimum amount of information that we hope to submit with the dataset that we make publicly available.
 3. Standardize the data to that of the column headers’ standards. 
 4. Optional: input columns to relational database
 5. Publish data to NCEI and other potential funding specific sites
 
+</br>
+
 
 ## Submitting metadata and environmental data to repositories
 
 OAR ’Omics projects should make their metadata and non-’omics data (non-“big data”) publicly accessible to the appropriate repositories (also see [Table 1](https://github.com/aomlomics/omics-data-management/wiki/1-Omics-Data#repositories)).
 
+</br>
+
 ### NCEI
 Send metadata and environmental data to the [National Centers for Environmental Information (NCEI)](https://www.ncei.noaa.gov/), generally excluding ’omics data, as these large datasets should be stored in the relevant [long-term data repository](https://github.com/aomlomics/omics-data-management/wiki/1-Omics-Data#repositories) and linked from NCEI to those records with persistent identifiers. Although NCEI can curate ’omics datasets smaller than 20 GB (i.e., most proteomic and metabolomic datasets), it does not permit the critically important interactive querying feature that is integral to all ’omics-tailored data repositories and so should not be the lone repository for ’omics data. 
+
+</br>
 
 ### Domain-specific databases 
 
@@ -32,6 +57,8 @@ Send metadata and environmental data to the [National Centers for Environmental 
 * [Earth Science Information Partners (ESIP)](https://www.esipfed.org/esip-endorsed) Biological Data Standards.  
 * [International Organization for Standardization (ISO)](https://www.iso.org/) standards with guidance from NOAA’s [National Geophysical Data Center (NGDC)](https://www.ngdc.noaa.gov/wiki/index.php/MI_Metadata).
 
+</br>
+
 ### Metadata standards  
 Environmental metadata should be formatted according to one or more of the following standards: 
 * General ’omics projects: [Genomics Standards Consortium (GSC) Minimum Information about any (x) Sequence (MIxS)](https://gensc.org/mixs/).
@@ -39,14 +66,18 @@ Environmental metadata should be formatted according to one or more of the follo
 * Water samples (AOML standard): [Metadata Guide - Water](https://docs.google.com/document/d/1SHdzxy-Snh0QxIBS1ucXna3oZLHYSxwbXQDBWCneaGA/edit#)
 * Additional guidance from [ENA](https://ena-docs.readthedocs.io/) (European Nucleotide Archive), including [The ENA Metadata Model — ENA Training Modules 1 documentation](https://ena-docs.readthedocs.io/en/latest/submit/general-guide/metadata.html) and [Reporting Missing Values — ENA Training Modules 1 documentation](https://ena-docs.readthedocs.io/en/latest/submit/samples/missing-values.html). 
 
+</br>
+
 ### Timing of submission
 The suggested deadline for data to be published and accessible in NCEI is one year after the end date of the project for NOAA intramural PIs, two years after the end date of the project for extramural PIs, or before a paper is published using these data (whichever is sooner). This schedule is based on the [OAP Data Management Agreement](https://www.ncei.noaa.gov/products/ocean-acidification-data-stewardship).  
 
 **Point of contact for submissions**: The PI is responsible for working with NCEI to publish the data in a timely manner.  
 
+</br>
+
 ## Useful links
 * Metadata guides
-  + [National Microbiome Data Collaborative (NMDC)](https://microbiomedata.org/introduction-to-metadata-and-ontologies/)
+  + [National Microbiome Data Collaborative (NMDC)](https://microbiomedata.org/introduction-to-metadata-and-ontologies/) -- covers additional metadata
   + [Earth Microbiome Project (EMP)](https://earthmicrobiome.org/protocols-and-standards/metadata-guide/)
 * Metadata standards
   + [GSC defined terms](https://www.gensc.org/pages/standards/all-terms.html)
@@ -54,3 +85,9 @@ The suggested deadline for data to be published and accessible in NCEI is one ye
   + [BeBOP-OBON Protocol Collection Template](https://github.com/BeBOP-OBON/0_protocol_collection_template)
   + [BeBOP-OBON Minimum Information about an Omics Protocol](https://github.com/BeBOP-OBON/miop)
   + [GBWG - Sustainable DarwinCore MIxS Interoperability - TDWG](https://www.tdwg.org/community/gbwg/MIxS/)
+
+</br>
+
+## Templates
+
+(pull from MIxS/AOML)
