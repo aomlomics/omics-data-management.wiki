@@ -42,3 +42,4 @@ Preparation metadata is directly related to the preparation of the biomaterial u
 NCBI repositories (e.g., SRA, GenBank) provide templates for the minimum required preparation metadata. We recommend submitting your sample metadata and generating BioSample accession IDs first, although you can do both steps at the same time. 
 
 https://submit.ncbi.nlm.nih.gov/templates/
+https://www.ncbi.nlm.nih.gov/genbank/submit_types/
