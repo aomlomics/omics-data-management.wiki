@@ -43,3 +43,4 @@ NCBI repositories (e.g., SRA, GenBank) provide templates for the minimum require
 
 https://submit.ncbi.nlm.nih.gov/templates/
 https://www.ncbi.nlm.nih.gov/genbank/submit_types/
+https://metagenote.niaid.nih.gov/
