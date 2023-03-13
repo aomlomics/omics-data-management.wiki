@@ -2,7 +2,7 @@
 ## Sample metadata templates
 Genome Standards Consortium MIxS templates are the standard for sample metadata, which includes information about the primary sample: when it was collected (e.g., date and time), where it was collected from (e.g., latitude, longitude, elevation/depth, site name, country, etc.), what kind of sample it was (e.g., soil, seawater, feces), and the properties of the environment during collection (e.g., temperature, salinity, pH) or experimental condition (e.g., experimental or control, disease state) from which the sample was taken. 
 
-NCBI provides a [useful link](https://submit.ncbi.nlm.nih.gov/biosample/template/) to download sample metadata templates (aka 'packages') based on your sequence data type and sample environment. These templates will be appropriate for the majority of NOAA 'Omics projects that generate DNA/RNA sequence data. A guide to choosing the right metadata package given your 'omics data type is below:  
+NCBI provides a [useful link](https://submit.ncbi.nlm.nih.gov/biosample/template/) to download sample metadata templates (aka 'packages') based on your sequence data type and sample environment. These templates will be appropriate for the majority of NOAA 'Omics projects that generate DNA/RNA sequence data, and can be used to **generate NCBI BioSamples**. A guide to choosing the right metadata package given your 'omics data type is below:  
 
 | Data type | Description | Metadata package |
 |---|---|---|
@@ -39,7 +39,7 @@ While these templates provide some information of formatting and support the min
 
 Preparation metadata is directly related to the preparation of the biomaterial undergoing the 'omics assay and the process of performing the assay. A primary sample could be split (aliquoted) and processed through multiple preparation methods; therefore, there could be multiple sets of preparation metadata for a single set of samples.  
 
-NCBI repositories (e.g., SRA, GenBank) provide templates for the minimum required preparation metadata. We recommend submitting your sample metadata and generating BioSample accession IDs first, although you can do both steps at the same time. 
+NCBI repositories (e.g., SRA, GenBank) provide some templates for the minimum required preparation metadata, while in other cases they require interactive user input. We recommend submitting your sample metadata and generating BioSample accession IDs first, although you can do both steps at the same time. **Recommend creating our own example spreadsheet for prep metadata**
 
 https://submit.ncbi.nlm.nih.gov/templates/
 https://www.ncbi.nlm.nih.gov/genbank/submit_types/
