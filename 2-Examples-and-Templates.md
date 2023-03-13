@@ -41,6 +41,19 @@ Preparation metadata is directly related to the preparation of the biomaterial u
 
 NCBI repositories (e.g., SRA, GenBank) provide some templates for the minimum required preparation metadata, while in other cases they require interactive user input. We recommend submitting your sample metadata and generating BioSample accession IDs first, although you can do both steps at the same time. **Recommend creating our own example spreadsheet for prep metadata**
 
-https://submit.ncbi.nlm.nih.gov/templates/
-https://www.ncbi.nlm.nih.gov/genbank/submit_types/
-https://metagenote.niaid.nih.gov/
+**High-throughput sequencing data (SRA)**
+
+Projects using high-throughput sequencing data (e.g., amplicon, metagenomic, RNASeq, RAD-Seq) can use the [NCBI SRA template](https://ftp-trace.ncbi.nlm.nih.gov/sra/metadata_table/SRA_metadata_acc.xlsx).
+
+** Sanger sequencing**
+
+Projects generated without high-throughput sequencing (e.g., single gene Sanger sequencing) can use the [NCBI Genbank template](https://submit.ncbi.nlm.nih.gov/about/bankit/).  
+
+### Metadata formats and custom fields
+
+**Include table with 
+
+## Useful links
+[GenBank templates](https://submit.ncbi.nlm.nih.gov/templates/)
+[Where to submit different NCBI data types](https://www.ncbi.nlm.nih.gov/genbank/submit_types/)
+[NIH tool to format all types of metadata](https://metagenote.niaid.nih.gov/)
