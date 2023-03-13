@@ -22,6 +22,23 @@ Planning how and what metadata is recorded in a standardized way from the start 
 
 Metadata should be collated from primary sources (e.g., paper notes, emails, external collaborators, lab notebooks) and associated with sample IDs as soon as possible after it is generated. Primary sources of metadata should be backed up in case they are needed as a reference later. During this stage, the metadata should be evaluated for potential errors (e.g., incorrect GPS coordinates, missing data) and followed up on with the original data collector.
 
+## Metadata formats and custom fields
+
+While templates from NCBI provide some information of formatting and support the minimum metadata required for submission, we provide additional formatting details and recommended custom metadata fields below:
+
+| Field name | Format | Description | Custom |
+|---|---|---|---|
+| sample_name | {text} (restricted) | Identifies a sample and should be descriptive. It is the primary key and must be unique. Allowed characters are alphabetic [A-Za-z], numeric [0-9], and periods .. Disallowed characters include space, _, -, #, %, /, &, and *. | FALSE |
+| taxid | {integer} | NCBI taxon ID for the sample. Should indicate metagenome being investigated. Examples: 410658 for soil metagenome, 749906 for gut metagenome, 412755 for marine sediment metagenome, 408172 for marine metagenome (seawater), or 449393 for freshwater metagenome. If unspecified use 408169. | TRUE |
+| organism | {text} | Common name for the provided NCBI taxon ID (must match taxon_id above). Examples: soil metagenome, gut metagenome, marine sediment metagenome, marine metagenome. | FALSE |
+| host_subject_id | {text} | An identifier for the ‘host’. Should be specific to a host, and can be a one-to-many relationship with samples. If this is not a host-associated study, this can be an identifier for a replicate, or can be the same as sample_name. | TRUE |
+| description | {text} | Description of the sample. | TRUE |
+| physical_specimen_location | {text} | Where you would go to find physical sample or DNA, regardless of whether it is still available or not. | TRUE |
+| physical_specimen_remaining | {boolean} | Is there still physical sample (e.g., soil, not DNA) available? True or False. | TRUE |
+| collection_date | yyyy-mm-dd hh:mm | The time of sampling, either as an instance (single point in time) or interval. In case no exact time is available, the date/time can be right truncated. Examples: 2008-01-23T19:23:10+00:00 (T optional), 2008-01-23T19:23:10 (T optional), 2008-01-23, 2008-01, and 2008; all are ISO8601 compliant except 2008-01 and 2008. Date range may also be specified: 2007-2008 or 02/2011-04/2011. | FALSE |
+| latitude_deg | {decimal degrees} | Latitude where sample was collected. Postive if north of equator, negative if south of equator. Examples: 18.580 and -89.122. | TRUE |
+| longitude_deg | {decimal degrees} | Longitude where sample was collected. Positive if east of prime meridian, negative if west of prime meridian. Examples: 40.743 and -10.530. | TRUE |
+
 ## Refining metadata to a standard
 
 Standardizing the format of your metadata can both facilitate sharing of your results with others and improve identification of errors within your own metadata. Having a method-specific template Google Sheet or Excel file for metadata that you use across all similar studies can be very helpful. This template should include a second sheet or file with a "data dictionary" defining the desired attribute columns and formats. Refining your metadata to a standard has benefits for internal use, publication, and repository submission. Refined metadata should have the following characteristics:
