@@ -32,4 +32,14 @@ Projects using high-throughput sequencing data (e.g., amplicon, metagenomic, RNA
 
 Projects generated without high-throughput sequencing (e.g., single gene Sanger sequencing) can use the [NCBI Genbank template](https://submit.ncbi.nlm.nih.gov/about/bankit/).  
 
+## Submitting processed DNA/RNA data
+
+# Other 'omics data types
+
+For NOAA Omics projects that generate biological data other than DNA/RNA sequencing:
+
+* Targeted quantitative surveys (qPCR, ddPCR…)
+* Proteomics
+* Metabolomics  
+
 **While these templates provide some information of formatting and support the minimum metadata required for submission to NCBI, we provide additional formatting details and recommended custom metadata fields on the [Metadata page](https://github.com/aomlomics/omics-data-management/wiki/3-Metadata-Guidelines#metadata-formats-and-custom-fields)**
