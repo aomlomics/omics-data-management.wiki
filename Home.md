@@ -1,0 +1,1 @@
+Site map with figure
