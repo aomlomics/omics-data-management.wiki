@@ -32,7 +32,7 @@ NCBI repositories (e.g., SRA, GenBank) provide some templates for the minimum re
 
 Projects using high-throughput sequencing data (e.g., amplicon, metagenomic, RNASeq, RAD-Seq) can use the [NCBI SRA template](https://ftp-trace.ncbi.nlm.nih.gov/sra/metadata_table/SRA_metadata_acc.xlsx).
 
-** Sanger sequencing**
+**Sanger sequencing**
 
 Projects generated without high-throughput sequencing (e.g., single gene Sanger sequencing) can use the [NCBI Genbank template](https://submit.ncbi.nlm.nih.gov/about/bankit/).  
 
