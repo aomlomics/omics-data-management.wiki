@@ -15,6 +15,8 @@ Genome Standards Consortium MIxS templates are the standard for sample metadata.
 
 For most NOAA 'Omics projects, the `water` or `sediment` environmental packages will be appropriate.
 
+### Metadata formats and custom fields
+
 While these templates provide some information of formatting and support the minimum metadata required for submission to NCBI, we provide additional formatting details and recommended custom metadata fields below:
 
 | Field name | Format | Description | Custom |
