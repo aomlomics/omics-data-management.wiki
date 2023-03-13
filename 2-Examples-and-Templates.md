@@ -1,3 +1,5 @@
+**While the templates linked to below provide some information on metadata formatting and support the minimum metadata required for submission to NCBI, we provide additional formatting guidance and recommended custom metadata fields on the [Metadata page](https://github.com/aomlomics/omics-data-management/wiki/3-Metadata-Guidelines#metadata-formats-and-custom-fields).**
+
 # DNA/RNA sequence data
 ## Sample metadata templates
 Genome Standards Consortium MIxS templates are the standard for sample metadata, which includes information about the primary sample: when it was collected (e.g., date and time), where it was collected from (e.g., latitude, longitude, elevation/depth, site name, country, etc.), what kind of sample it was (e.g., soil, seawater, feces), and the properties of the environment during collection (e.g., temperature, salinity, pH) or experimental condition (e.g., experimental or control, disease state) from which the sample was taken. 
@@ -39,8 +41,6 @@ For NOAA Omics projects that generate biological data other than DNA/RNA sequenc
 * Targeted quantitative surveys (qPCR, ddPCR…)
 * Proteomics
 * Metabolomics  
-
-**While these templates provide some information of formatting and support the minimum metadata required for submission to NCBI, we provide additional formatting details and recommended custom metadata fields on the [Metadata page](https://github.com/aomlomics/omics-data-management/wiki/3-Metadata-Guidelines#metadata-formats-and-custom-fields)**
 
 # Submitting processed Omics data
 
