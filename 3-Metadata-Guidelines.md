@@ -16,20 +16,6 @@ For an 'omics study, metadata exist at multiple stages along the path from sampl
 * Data processing/analysis metadata: includes both primary 
 * Feature metadata: ID number, sequence, taxonomy (multiple)
 
-## Metadata repositories
-
-| Project type          | Metadata repositories     | 
-| --------------------- | ------------------------- | 
-| Environmental survey  | [NCEI](https://www.ncei.noaa.gov/archive) & [NCBI](https://www.ncbi.nlm.nih.gov/sra/docs/submit/#accepted-data)               |
-| Mesocosm experiment   | [NCEI](https://www.ncei.noaa.gov/archive) & [NCBI](https://www.ncbi.nlm.nih.gov/sra/docs/submit/#accepted-data)                 |
-| Laboratory experiment | [NCBI](https://www.ncbi.nlm.nih.gov/sra/docs/submit/#accepted-data)                        |
-| Genome/reference sequencing | [NCBI](https://www.ncbi.nlm.nih.gov/sra/docs/submit/#accepted-data)                  |
-| Non-DNA/RNA data (e.g.: metabolomics, proteomics) | Specialized repository and/or [NCEI](https://www.ncei.noaa.gov/archive) (if environmental), [NCBI](https://www.ncbi.nlm.nih.gov/sra/docs/submit/#accepted-data)  |
-
-<!--
-Can we submit metadata to BioSample without sequence data?
-\!-->
-
 ## Recording metadata
 
 Planning how and what metadata is recorded in a standardized way from the start of every project will go a long way towards saving time when submitting your data to data repositories, as well as improving overall research reproducibility. Typically, each individual sample is recorded as a row and metadata attributes for each sample are recorded in columns. The specific metadata attributes will vary depending on your 'omics method, but generally the sample metadata should contain the minimum, yet comprehensive information about the physical and chemical conditions of the sample, from collection through sequencing. A (non-comprehensive) list could include sampling environment, molecular lab procedure names, sequencing platform and model (required by NCBI SRA), and data processing steps, and external identifications from additional processing steps, e.g. sample IDs from a sequencing organization. 
@@ -55,6 +41,18 @@ A general workflow for transforming and refining metadata:
 ## Submitting metadata and environmental data to repositories
 
 OAR ’Omics projects should make their metadata and non-’omics data (non-“big data”) publicly accessible to the appropriate repositories (also see [Table 1](https://github.com/aomlomics/omics-data-management/wiki/1-Omics-Data#repositories)).
+
+| Project type          | Metadata repositories     | 
+| --------------------- | ------------------------- | 
+| Environmental survey  | [NCEI](https://www.ncei.noaa.gov/archive) & [NCBI](https://www.ncbi.nlm.nih.gov/sra/docs/submit/#accepted-data)               |
+| Mesocosm experiment   | [NCEI](https://www.ncei.noaa.gov/archive) & [NCBI](https://www.ncbi.nlm.nih.gov/sra/docs/submit/#accepted-data)                 |
+| Laboratory experiment | [NCBI](https://www.ncbi.nlm.nih.gov/sra/docs/submit/#accepted-data)                        |
+| Genome/reference sequencing | [NCBI](https://www.ncbi.nlm.nih.gov/sra/docs/submit/#accepted-data)                  |
+| Non-DNA/RNA data (e.g.: metabolomics, proteomics) | Specialized repository and/or [NCEI](https://www.ncei.noaa.gov/archive) (if environmental), [NCBI](https://www.ncbi.nlm.nih.gov/sra/docs/submit/#accepted-data)  |
+
+<!--
+Can we submit metadata to BioSample without sequence data?
+\!-->
 
 ### NCEI
 
