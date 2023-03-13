@@ -6,9 +6,9 @@ For an 'omics study, metadata exist at multiple stages along the path from sampl
 
 ### Sample metadata
 
-*Most of this would not be considered metadata in the strict (non-omics) sense. It is data, but it is used as contextual data for the omics data.*
+Information about the primary sample: when it was collected (e.g., date and time), where it was collected from (e.g., latitude, longitude, elevation/depth, site name, country, etc.), what kind of sample it was (e.g., soil, seawater, feces), and the properties of the environment during collection (e.g., temperature, salinity, pH) or experimental condition (e.g., experimental or control, disease state) from which the sample was taken. Sample metadata are not dependent on how the sample was processed; that is called preparation metadata (see next item).
 
-* Sample metadata: this is specified by the MIxS Package
+*Most of this would not be considered metadata in the strict (non-omics) sense. It is data, but it is used as contextual data for the omics data.* 
 
 ### Experimental metadata
 
@@ -108,3 +108,5 @@ The suggested deadline for data to be published and accessible in NCEI is one ye
   + [BeBOP-OBON Protocol Collection Template](https://github.com/BeBOP-OBON/0_protocol_collection_template)
   + [BeBOP-OBON Minimum Information about an Omics Protocol](https://github.com/BeBOP-OBON/miop)
   + [GBWG - Sustainable DarwinCore MIxS Interoperability - TDWG](https://www.tdwg.org/community/gbwg/MIxS/)
+  + [GenBank templates](https://submit.ncbi.nlm.nih.gov/templates/)
+  + [NIH tool to format all types of metadata](https://metagenote.niaid.nih.gov/)
