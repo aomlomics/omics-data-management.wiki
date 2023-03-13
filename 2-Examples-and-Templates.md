@@ -42,7 +42,7 @@ For NOAA Omics projects that generate biological data other than DNA/RNA sequenc
 
 **While these templates provide some information of formatting and support the minimum metadata required for submission to NCBI, we provide additional formatting details and recommended custom metadata fields on the [Metadata page](https://github.com/aomlomics/omics-data-management/wiki/3-Metadata-Guidelines#metadata-formats-and-custom-fields)**
 
-## Submitting processed Omics data
+# Submitting processed Omics data
 
 If your 'omics data is processed using bioinformatics, the resulting file(s) from those analyses should also be archived. Below are suggested formats and destinations repositories for common environmental 'omics datasets. Please note that, although NOAA's Coral Reef Information System ([CoRIS](https://www.coris.noaa.gov/CoRIS)) is the preferred venue for archiving NOAA-funded coral reef data, all CoRIS submissions are handled by NCEI.
 
