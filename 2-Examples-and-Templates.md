@@ -1,19 +1,15 @@
 ## Metadata templates 
 Genome Standards Consortium MIxS templates are the standard for sample metadata... NCBI provides a [useful link](https://submit.ncbi.nlm.nih.gov/biosample/template/) to download sample metadata templates (aka 'packages') based on your sequence data type and sample environment. These templates will be appropriate for the majority of NOAA 'Omics projects that generate DNA/RNA sequence data. A guide to choosing the right metadata package is below:  
 
-| Metadata field | Required? | Definition | Comment |
-|---|---|---|---|
-| analysis type | required | The type of analysis performed | E.g., differential gene expression, transcriptome assembly, methylation profiling. ontology field - e.g. EFO, OBI or EDAM |
-| computational method | required | The specific computational method or algorithm used as part of the analysis | ontology field - e.g. EFO or EDAM |
-| normalization strategy | required | The approach used to normalize the data | ontology field - e.g. EFO or EDAM |
-| file format | required | The file format in which the analysis is provided | ontology field - e.g. EDAM |
-| file storage location | required | The location in which the data files are stored |  |
-| software package | recommended | The software package used for data analysis |  |
-| software version | recommended | The exact version number of the software package |  |
-| analysis code | recommended | A Github link or accession number of the code used to perform the analysis  |  |
-| analysis date | recommended | The date on which the analysis was performed |  |
-| read index | recommended | The sequencing read a specific file represents, eg read1 or index1 |  |
-| read length | recommended | The length of a sequenced read in this file, in nucleotides. |  |
-| assembly type | recommended | The assembly type of the genome reference file, eg primary, complete or patch assembly. |  |
-| reference genome version | recommended | The accession number of the genome reference, with version.  |  |
+| Data type | Description | Metadata package |
+|---|---|---|
+| amplicon survey | Use for any type of marker gene sequences, eg, 16S, 18S, 23S, 28S rRNA or COI obtained directly from the environment, without culturing or identification of the organisms. | MIMARKS Survey |
+| metagenome | Use for environmental and metagenome sequences. | MIMS Environmental/Metagenome |
+| metagenome-assembled genome | Use for metagenome-assembled genome sequences produced using computational binning tools that group sequences into individual organism genome assemblies starting from metagenomic data sets. | MIMAG Metagenome-assembled Genome |
+| single amplified genome | Use for single amplified genome sequences produced by isolating individual cells, amplifying the genome of each cell using whole genome amplification, and then sequencing the amplified DNA. | MISAG Single Amplified Genome |
+| uncultivated virus genome | Use for uncultivated virus genome identified in metagenome and metatranscriptome datasets. | MIUVIG Uncultivated Virus Genome |
+| amplicon specimen | Use for any type of marker gene sequences, eg, 16S, 18S, 23S, 28S rRNA or COI obtained from cultured or voucher-identifiable specimens. | MIMARKS Specimen |
+| cultured bacteria or archaea | Use for cultured bacterial or archaeal genomic sequences. | MIGS Cultured Bacterial/Archaeal |
+| viral genome | Use for virus genomic sequences. | MIGS Viral |
+| eukaryotic genome | Use for eukaryotic genomic sequences. | MIGS Eukaryotic |
 
