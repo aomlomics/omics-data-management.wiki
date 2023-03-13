@@ -1,4 +1,5 @@
-## Metadata templates for DNA/RNA data
+# DNA/RNA sequence data
+## Sample metadata templates
 Genome Standards Consortium MIxS templates are the standard for sample metadata... NCBI provides a [useful link](https://submit.ncbi.nlm.nih.gov/biosample/template/) to download sample metadata templates (aka 'packages') based on your sequence data type and sample environment. These templates will be appropriate for the majority of NOAA 'Omics projects that generate DNA/RNA sequence data. A guide to choosing the right metadata package given your 'omics data type is below:  
 
 | Data type | Description | Metadata package |
@@ -32,3 +33,6 @@ While these templates provide some information of formatting and support the min
 | latitude_deg | {decimal degrees} | Latitude where sample was collected. Postive if north of equator, negative if south of equator. Examples: 18.580 and -89.122. | TRUE |
 | longitude_deg | {decimal degrees} | Longitude where sample was collected. Positive if east of prime meridian, negative if west of prime meridian. Examples: 40.743 and -10.530. | TRUE |
 
+## Assay metadata templates 
+
+Assay metadata is directly related to the preparation of the biomaterial undergoing the assay and the process of performing the assay. 
