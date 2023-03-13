@@ -36,7 +36,7 @@ Projects using high-throughput sequencing data (e.g., amplicon, metagenomic, RNA
 
 Projects generated without high-throughput sequencing (e.g., single gene Sanger sequencing) can use the [NCBI Genbank template](https://submit.ncbi.nlm.nih.gov/about/bankit/).  
 
-# Other 'omics data types
+# Other omics data types
 
 For NOAA Omics projects that generate biological data other than DNA/RNA sequencing:
 
@@ -44,7 +44,7 @@ For NOAA Omics projects that generate biological data other than DNA/RNA sequenc
 * Proteomics
 * Metabolomics  
 
-# Submitting processed Omics data
+# Submitting processed omics data
 
 If your 'omics data is processed using bioinformatics, the resulting file(s) from those analyses should also be archived. Below are suggested formats and destinations repositories for common environmental 'omics datasets. Please note that, although NOAA's Coral Reef Information System ([CoRIS](https://www.coris.noaa.gov/CoRIS)) is the preferred venue for archiving NOAA-funded coral reef data, all CoRIS submissions are handled by NCEI.
 
