@@ -1,4 +1,11 @@
-The FAIR data principles were defined in the 2016 *Scientific Data* paper [The FAIR Guiding Principles for scientific data management and stewardship](https://www.nature.com/articles/sdata201618) and are listed [here](https://www.go-fair.org/fair-principles/). The criteria of the FAIR principles are as follows:
+## Motivation
+
+The advantages of good data management for NOAA's mission, including machine readability and compliance with US Government mandates.
+</br>
+
+### Why manage data
+
+The **FAIR data principles** were defined in the 2016 *Scientific Data* paper [The FAIR Guiding Principles for scientific data management and stewardship](https://www.nature.com/articles/sdata201618) and are listed [here](https://www.go-fair.org/fair-principles/). The criteria of the FAIR principles are as follows:
 
 * Findable – Data/metadata should be richly described, include the identifier of the data they describe, be assigned a globally unique and persistent identifier, and be indexed in a searchable resource.
 * Accessible – Data/metadata should be retrievable by an identifier using a standardized communications protocol, which is open, free, and universally implementable, and the metadata should be accessible even when the data are no longer available.
@@ -18,6 +25,18 @@ Standard language for publications, timing of publishing
 ## Interoperable & Reusable
 
 Protocols -- fits with interoperable and reusable
+</br>
+
+### Machine readability
 
 </br>
-</br>
+
+### Government mandates
+
+* [White House Executive Order - Making Open and Machine Readable the New Default for Government Information (2013)](https://obamawhitehouse.archives.gov/the-press-office/2013/05/09/executive-order-making-open-and-machine-readable-new-default-government-)
+* [NOAA Plan for Increasing Public Access to Research Results (PARR) (2015)](https://www.glerl.noaa.gov/review2016/reviewer_docs/NOAA_PARR_Plan_v5.04.pdf) (also see [PARR website](https://www.ngdc.noaa.gov/parr.html))
+
+
+
+
+
