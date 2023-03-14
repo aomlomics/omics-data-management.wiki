@@ -10,13 +10,13 @@
 ## Data Management Plan (DMP) Templates
 
 * The [NOAA DMP Template v2.0.1](https://www.fisheries.noaa.gov/inportserve/waf/noaa/nos/orr/dmp/pdf/69133.pdf) has 8 required sections:
- 1. General Description of Data to be Managed
- 2. Point of Contact for this Data Management Plan (author or maintainer)
- 3. Responsible Party for Data Management -- Who is responsible for ensuring the proper management of the data produced?
- 4. Resources -- Programs must identify resources within their own budget for managing the data they produce.
- 5. Data Lineage and Quality -- Follows NOAA Information Quality Guidelines on the quality, objectivity, utility, and integrity of information which it disseminates.
- 6. Data Documentation
- 7. Data Access
- 8. Data Preservation and Protection 
+  1. General Description of Data to be Managed
+  2. Point of Contact for this Data Management Plan (author or maintainer)
+  3. Responsible Party for Data Management -- Who is responsible for ensuring the proper management of the data produced?
+  4. Resources -- Programs must identify resources within their own budget for managing the data they produce.
+  5. Data Lineage and Quality -- Follows NOAA Information Quality Guidelines on the quality, objectivity, utility, and integrity of information which it disseminates.
+  6. Data Documentation
+  7. Data Access
+  8. Data Preservation and Protection 
 * Alternative DMP template: [NMDC Data Management guide](https://nmdc-documentation.readthedocs.io/en/latest/howto_guides/data_plan.html) and accompanying [DMPTool to generate a template](https://dmptool.org/)
 
