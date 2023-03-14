@@ -20,5 +20,11 @@ The [NOAA DMP Template v2.0.1](https://www.fisheries.noaa.gov/inportserve/waf/no
   8. Data Preservation and Protection 
 
 
-Alternative DMP template: [NMDC Data Management guide](https://nmdc-documentation.readthedocs.io/en/latest/howto_guides/data_plan.html) and accompanying [DMPTool to generate a template](https://dmptool.org/)
+Alternative DMP template: [NMDC Omics Data Management guide](https://nmdc-documentation.readthedocs.io/en/latest/howto_guides/data_plan.html) and accompanying [DMPTool to generate a template](https://dmptool.org/), which has 6 sections: 
+ 1. Data Policy Compliance -- Identify any published data policies with which the project will comply, including the Data and Sample Policy of your primary funder as well as other policies that may be relevant if the project is part of a larger coordinated research program.
+ 2. Sample and Data Types -- Describe the data set including basic identification information, average size, volume of estimated number of data files produced
+ 3. Data Standards and Formats -- This section communicates that you are aware of and will abide by community best practices whenever possible. 
+ 4. Roles and Responsibilities -- How your data management plan will be executed and ensures that your team’s data management responsibilities are clearly defined.
+ 5. Data Dissemination and Archiving -- describes what the final data products will be and how you will protect data if applicable. 
+ 6. Data and Sample Preservation -- This section communicates the sustainability plan for your data, showing your funder that the data products will last after the completion of the project.
 
