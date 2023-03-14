@@ -26,6 +26,8 @@ Metadata should be collated from primary sources (e.g., paper notes, emails, ext
 
 While templates from NCBI provide some information of formatting and support the minimum metadata required for submission, we provide additional formatting details and recommended custom metadata fields below:
 
+**Table 3**
+
 | Field name | Format | Description | Custom |
 |---|---|---|---|
 | sample_name | {text} (restricted) | Identifies a sample and should be descriptive. It is the primary key and must be unique. Allowed characters are alphabetic [A-Za-z], numeric [0-9], and periods .. Disallowed characters include space, _, -, #, %, /, &, and *. | FALSE |
