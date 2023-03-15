@@ -13,10 +13,16 @@ The **FAIR data principles** were defined in the 2016 *Scientific Data* paper [T
 * Reusable – Data/metadata are richly described with a plurality of accurate and relevant attributes, are released with a clear and accessible data usage license, are associated with detailed provenance, and meet domain-relevant community standards.
 
 </br>
+## Useful Resources for FAIRification
+
+* [https://www.go-fair.org/how-to-go-fair/](GO FAIR)
+* [https://www.openscapes.org/approach/](Openscapes)
+* [https://www.cos.io/products/osf](Center for Open Science)
 
 ## Findable & Accessible
 
 How to find NOAA and other data, and how to make your data findable (keywords, persistent identifiers, cross-listing)
+
 
 Standard language for publications, timing of publishing
 
