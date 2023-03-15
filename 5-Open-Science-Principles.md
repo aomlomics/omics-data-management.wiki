@@ -15,9 +15,9 @@ The **FAIR data principles** were defined in the 2016 *Scientific Data* paper [T
 </br>
 ## Useful Resources for FAIRification
 
-* [https://www.go-fair.org/how-to-go-fair/](GO FAIR)
-* [https://www.openscapes.org/approach/](Openscapes)
-* [https://www.cos.io/products/osf](Center for Open Science)
+* [GO FAIR](https://www.go-fair.org/how-to-go-fair/)
+* [Openscapes](https://www.openscapes.org/approach/)
+* [Center for Open Science](https://www.cos.io/products/osf)
 
 ## Findable & Accessible
 
