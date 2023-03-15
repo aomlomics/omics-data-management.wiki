@@ -24,6 +24,10 @@ The **FAIR data principles** were defined in the 2016 *Scientific Data* paper [T
 
 ### How to find NOAA and other data, and how to make your data findable (keywords, persistent identifiers, cross-listing)
 * List of keywords:
+* Register for an [ORCiD](https://data.gov/developers/blog/primer-machine-readability-online-documents-and-data/index.html)
+
+
+</br>
 
 ### Standard language for publications, timing of publishing
 
