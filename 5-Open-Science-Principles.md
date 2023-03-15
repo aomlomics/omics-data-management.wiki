@@ -23,9 +23,9 @@ The **FAIR data principles** were defined in the 2016 *Scientific Data* paper [T
 ## Findable & Accessible
 
 ### How to find NOAA and other data, and how to make your data findable (keywords, persistent identifiers, cross-listing)
-* List of keywords:
-* Register for an [ORCiD](https://data.gov/developers/blog/primer-machine-readability-online-documents-and-data/index.html)
-
+* List of keywords to include with 'Omics studies:
+* Register for an [ORCiD](https://data.gov/developers/blog/primer-machine-readability-online-documents-and-data/index.html), which links all of your research works to a persistent and unique identifier.
+* Cross-list publications and other research material on platforms like [ResearchGate](https://www.researchgate.net/) and [Biorxiv](https://www.biorxiv.org/)
 
 </br>
 
