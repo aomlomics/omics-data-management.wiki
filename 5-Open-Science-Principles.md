@@ -13,6 +13,7 @@ The **FAIR data principles** were defined in the 2016 *Scientific Data* paper [T
 * Reusable – Data/metadata are richly described with a plurality of accurate and relevant attributes, are released with a clear and accessible data usage license, are associated with detailed provenance, and meet domain-relevant community standards.
 
 </br>
+
 ## Useful Resources for FAIRification
 
 * [GO FAIR](https://www.go-fair.org/how-to-go-fair/)
