@@ -25,13 +25,13 @@ The **FAIR data principles** were defined in the 2016 *Scientific Data* paper [T
 ### How to find NOAA and other data, and how to make your data findable (keywords, persistent identifiers, cross-listing)
 * List of keywords:
 
-Standard language for publications, timing of publishing
+### Standard language for publications, timing of publishing
 
 </br>
 
 ## Interoperable & Reusable
 
-Protocols -- fits with interoperable and reusable
+### Protocols -- fits with interoperable and reusable
 </br>
 
 ### Machine readability
