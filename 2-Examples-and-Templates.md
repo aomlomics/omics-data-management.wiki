@@ -42,6 +42,8 @@ For NOAA Omics projects that generate biological data other than DNA/RNA sequenc
 
 * Targeted quantitative surveys (qPCR, ddPCR…)
 * Proteomics
+
+
 | Sample Data | Required? | Definition or Example | Recommended Format | Repository |
 |---|---|---|---|---|
 |MS data|Y|Original proprietary files provided by the instruments used in the study (e.g. Thermo RAW)| [mzML](https://www.psidev.info/mzML); </br> *Controlled vocabulary:* [MS ontology](https://www.ebi.ac.uk/ols/ontologies/ms); </br> *File formatting details:* [Pride](https://www.ebi.ac.uk/pride/markdownpage/pridefileformats)| [PRIDE](https://www.ebi.ac.uk/pride/markdownpage/pridefileformats)
