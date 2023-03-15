@@ -42,7 +42,21 @@ For NOAA Omics projects that generate biological data other than DNA/RNA sequenc
 
 * Targeted quantitative surveys (qPCR, ddPCR…)
 * Proteomics
+| Sample Data | Required? | Definition or Example | Recommended Format | Repository |
+|---|---|---|---|---|
+|MS data|Y|Original proprietary files provided by the instruments used in the study (e.g. Thermo RAW)| [mzML](https://www.psidev.info/mzML); </br> *Controlled vocabulary:* [MS ontology](https://www.ebi.ac.uk/ols/ontologies/ms); </br> *File formatting details:* [Pride](https://www.ebi.ac.uk/pride/markdownpage/pridefileformats)| [PRIDE](https://www.ebi.ac.uk/pride/markdownpage/pridefileformats)
+|Sequencing  data | N | Amino acid sequences, Whole genome sequences, RNA seq, Whole Exome Sequences | [FASTA](https://www.ncbi.nlm.nih.gov/genbank/fastaformat/), [FASTQ](https://www.ncbi.nlm.nih.gov/sra/docs/submitformats/#:~:text=Fastq%20consists%20of%20a%20defline,There%20are%20many%20variations.)| [MassIVE](https://massive.ucsd.edu/ProteoSAFe/static/massive.jsp), </br> [PRIDE](https://www.ebi.ac.uk/pride/markdownpage/pridefileformats) (as optional data), [NCBI SRA](https://www.ncbi.nlm.nih.gov/sra)|
+
+**Other options for repositories, as well as general data submission [guidelines](http://www.proteomexchange.org/docs/guidelines_px.pdf) can be found on the ([ProteomeXchange](https://www.proteomexchange.org/)) website.**
+
+
+
 * Metabolomics  
+
+| Sample Data | Required? | Definition or Example | Recommended Format | Repository |
+|---|---|---|---|---|
+|Raw NMR or MS data| Y | *NMR*: can be free induction decay (FID) or fourier transformed (FT) ; Should also include instrument and software versions.| Open Source Formats ([mzML](https://www.psidev.info/mzML), [mzXML](https://sashimi.sourceforge.net/schema_revision/mzXML_2.1/Doc/mzXML_2.1_tutorial.pdf), [CDF](https://cdf.gsfc.nasa.gov/))| [Metabolomics Workbench](https://www.metabolomicsworkbench.org/data/faq.php)|
+|Sequencing Data| N | Whole genome, Amplicon, Transcriptome | [FASTA](https://www.ncbi.nlm.nih.gov/genbank/fastaformat/), [FASTQ](https://www.ncbi.nlm.nih.gov/sra/docs/submitformats/#:~:text=Fastq%20consists%20of%20a%20defline,There%20are%20many%20variations.) | [NCBI SRA](https://www.ncbi.nlm.nih.gov/sra)|
 
 # Submitting processed omics data
 
