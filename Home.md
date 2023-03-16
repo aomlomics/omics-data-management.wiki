@@ -6,17 +6,11 @@ Welcome to the NOAA Omics Data Management Guide!
 
 ### Experienced users
 
-If you are an experienced user looking for a quick start guide to managing your data and metadata, start with the section [Getting Started](https://github.com/aomlomics/omics-data-management/wiki/1-Getting-Started), then check out [Examples and Templates](https://github.com/aomlomics/omics-data-management/wiki/2-Examples-and-Templates).
+If you are an experienced user looking for a quick start guide to managing your data and metadata, we suggest starting with the section [Getting Started](https://github.com/aomlomics/omics-data-management/wiki/1-Getting-Started) and then [Examples and Templates](https://github.com/aomlomics/omics-data-management/wiki/2-Examples-and-Templates) to work with your own data.
 
 ### New users
 
-If you are new to creating data management plans, or want more background on best practices in data management, each of the sections will be useful. We suggest the following order:
-
-1. [Getting Started](https://github.com/aomlomics/omics-data-management/wiki/1-Getting-Started)
-2. [Metadata Guidelines](https://github.com/aomlomics/omics-data-management/wiki/3-Metadata-Guidelines)
-3. [Omics Data](https://github.com/aomlomics/omics-data-management/wiki/4-Omics-Data)
-4. [Open Science Principles](https://github.com/aomlomics/omics-data-management/wiki/5-Open-Science-Principles)
-5. [Examples and Templates](https://github.com/aomlomics/omics-data-management/wiki/2-Examples-and-Templates)
+If you are new to creating data management plans, or want more background on best practices in data management, each of the sections will be useful. We suggest starting with [Getting Started](https://github.com/aomlomics/omics-data-management/wiki/1-Getting-Started), then getting more detail from sections [Metadata Guidelines](https://github.com/aomlomics/omics-data-management/wiki/3-Metadata-Guidelines) and [Omics Data](https://github.com/aomlomics/omics-data-management/wiki/4-Omics-Data), and learning more about [Open Science Principles](https://github.com/aomlomics/omics-data-management/wiki/5-Open-Science-Principles), before turning to [Examples and Templates](https://github.com/aomlomics/omics-data-management/wiki/2-Examples-and-Templates) to work with your own data.
 
 ## Overview
 
