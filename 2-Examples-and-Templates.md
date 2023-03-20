@@ -19,6 +19,7 @@ NCBI provides a [useful link](https://submit.ncbi.nlm.nih.gov/biosample/template
 | cultured bacteria or archaea | Use for cultured bacterial or archaeal genomic sequences. | MIGS Cultured Bacterial/Archaeal |
 | viral genome | Use for virus genomic sequences. | MIGS Viral |
 | eukaryotic genome | Use for eukaryotic genomic sequences. | MIGS Eukaryotic |
+| qPCR/ddPCR/rt-PCR | Use for any type of real time PCR, quantitative PCR (qPCR), or digital PCR. | MIQE, RDML, & dMIQE |
 
 For most NOAA 'Omics projects, the `water` or `sediment` environmental packages will be appropriate.
 
@@ -34,15 +35,127 @@ Projects using high-throughput sequencing data (e.g., amplicon, metagenomic, RNA
 
 **Sanger sequencing**
 
-Projects generated without high-throughput sequencing (e.g., single gene Sanger sequencing) can use the [NCBI Genbank template](https://submit.ncbi.nlm.nih.gov/about/bankit/).  
+Sequencing projects generated without high-throughput sequencing (e.g., single gene Sanger sequencing) can use the [NCBI Genbank template](https://submit.ncbi.nlm.nih.gov/about/bankit/).  
+  
 
 # Other omics data types
 
 For NOAA Omics projects that generate biological data other than DNA/RNA sequencing:
 
-* Targeted quantitative surveys (qPCR, ddPCR…)
-* Proteomics
+* **Targeted quantitative surveys (qPCR, ddPCR, rt-PCR)**
 
+Projects generated with real time PCR, qPCR, or dPCR and can use the Minimum Information for Publication of Quantitative Real-Time PCR Experiments (MIQE) [Real-time PCR Data Markup Language (RDML) template](https://rdml.org/index.html).
+
+Additional resources for best practices:
+1. Environmental Microbiology Minimum Information (EMMI) Guidelines [Borchardt et al. 2021](https://pubs.acs.org/doi/full/10.1021/acs.est.1c01767)
+2. The MIQE guidelines: minimum information for publication of quantitative real-time PCR experiments [Bustin et al. 2009](https://pubmed.ncbi.nlm.nih.gov/19246619/)
+3. Guidance on the Use of Targeted Environmental DNA (eDNA) Analysis for the
+Management of Aquatic Invasive Species and Species at Risk from the Canadian Science Advisory Secretariat [Abbot et al. 2021](https://westernregionalpanel.org/wp-content/uploads/2021/04/Canada_eDNAGuidanceDoc.pdf) 
+4. Best Practices in qPCR and dPCR Validation in Regulated Bioanalytical Laboratories [Hays et al. 2022](https://link.springer.com/article/10.1208/s12248-022-00686-1) American Association of Pharmaceutical Scientists Workshop
+3. [Sanders et al. 2018](https://www.sciencedirect.com/science/article/pii/S2214753517302097)
+4. [Langlosi et al. 2021](https://onlinelibrary.wiley.com/doi/full/10.1002/edn3.164)
+
+MIQE Checklist
+All essential information (E) must be submitted with the manuscript. Desirable information (D) should be submitted if available. If primers are from RTPrimerDB, information on qPCR target, oligonucleotides, protocols, and validation is available from that source.
+
+ITEM TO   CHECK | IMPORTANCE
+-- | --
+EXPERIMENTAL   DESIGN |  
+Definition of   experimental and control  groups | E
+Number within   each group | E
+Assay carried   out by core lab or investigator's lab? | D
+Acknowledgement   of authors' contributions | D
+SAMPLE |  
+Description | E
+Volume/mass of sample processed | D
+Microdissection or macrodissection | E
+Processing   procedure | E
+If frozen - how and how quickly? | E
+If fixed - with what, how quickly? | E
+Sample storage   conditions and duration (especially for FFPE samples) | E
+NUCLEIC ACID   EXTRACTION |  
+Procedure   and/or instrumentation | E
+Name of kit and details of any   modifications | E
+Source of additional reagents used | D
+Details of   DNase or RNAse treatment | E
+Contamination   assessment (DNA or RNA) | E
+Nucleic acid   quantification | E
+Instrument and method | E
+Purity (A260/A280) | D
+Yield | D
+RNA integrity   method/instrument | E
+RIN/RQI or Cq of 3' and 5'   transcripts | E
+Electrophoresis traces | D
+Inhibition testing (Cq dilutions, spike or   other) | E
+REVERSE   TRANSCRIPTION |  
+Complete   reaction conditions | E
+Amount of RNA and reaction volume | E
+Priming oligonucleotide (if using GSP)   and concentration | E
+Reverse transcriptase and concentration | E
+Temperature and time | E
+Manufacturer of reagents and catalogue   numbers | D
+Cqs with and   without RT | D*
+Storage   conditions of cDNA | D
+qPCR TARGET   INFORMATION |  
+If multiplex,   efficiency and LOD of each assay. | E
+Sequence   accession number | E
+Location of   amplicon | D
+Amplicon length | E
+In silico specificity   screen (BLAST, etc) | E
+Pseudogenes, retropseudogenes or other   homologs? | D
+Sequence alignment | D
+Secondary structure analysis of amplicon | D
+Location of   each primer by exon or intron (if applicable) | E
+What splice variants are targeted? | E
+qPCR   OLIGONUCLEOTIDES |  
+Primer   sequences | E
+RTPrimerDB   Identification Number | D
+Probe   sequences | D**
+Location and   identity of any modifications | E
+Manufacturer   of oligonucleotides | D
+Purification   method | D
+qPCR PROTOCOL |  
+Complete   reaction conditions | E
+Reaction volume and amount of cDNA/DNA | E
+Primer, (probe), Mg++ and dNTP   concentrations | E
+Polymerase identity and   concentration | E
+Buffer/kit identity and   manufacturer | E
+Exact chemical constitution of the   buffer | D
+Additives (SYBR Green I, DMSO, etc.) | E
+Manufacturer   of plates/tubes and catalog number | D
+Complete   thermocycling parameters | E
+Reaction setup   (manual/robotic) | D
+Manufacturer   of qPCR instrument | E
+qPCR   VALIDATION |  
+Evidence of   optimisation (from gradients) | D
+Specificity   (gel, sequence,  melt, or digest) | E
+For SYBR Green   I, Cq of the NTC | E
+Standard   curves with slope and y-intercept | E
+PCR efficiency calculated from slope | E
+Confidence interval for PCR efficiency   or standard error | D
+r2 of standard curve | E
+Linear dynamic   range | E
+Cq variation at lower limit | E
+Confidence intervals throughout range | D
+Evidence for   limit of detection | E
+If multiplex,   efficiency and LOD of each assay. | E
+DATA ANALYSIS |  
+qPCR analysis   program (source, version) | E
+Cq method determination | E
+Outlier identification and disposition | E
+Results of   NTCs | E
+Justification   of number and choice of reference genes | E
+Description of   normalisation method | E
+Number and   concordance of biological replicates | D
+Number and   stage (RT or qPCR) of technical replicates | E
+Repeatability   (intra-assay variation) | E
+Reproducibility   (inter-assay variation, %CV) | D
+Power analysis | D
+Statistical   methods for result significance | E
+Software   (source, version) | E
+Cq or raw data submission   using RDML | D
+
+* Proteomics
 
 | Sample Data | Required? | Definition or Example | Recommended Format | Repository |
 |---|---|---|---|---|
