@@ -51,7 +51,7 @@ Additional resources for best practices:
 2. The MIQE guidelines: minimum information for publication of quantitative real-time PCR experiments [Bustin et al. 2009](https://pubmed.ncbi.nlm.nih.gov/19246619/)
 3. Guidance on the Use of Targeted Environmental DNA (eDNA) Analysis for the
 Management of Aquatic Invasive Species and Species at Risk from the Canadian Science Advisory Secretariat [Abbot et al. 2021](https://westernregionalpanel.org/wp-content/uploads/2021/04/Canada_eDNAGuidanceDoc.pdf) 
-4. Best Practices in qPCR and dPCR Validation in Regulated Bioanalytical Laboratories [Hays et al. 2022](https://link.springer.com/article/10.1208/s12248-022-00686-1) American Association of Pharmaceutical Scientists Workshop
+4. Best Practices in qPCR and dPCR Validation in Regulated Bioanalytical Laboratories [Hays et al. 2022](https://link.springer.com/article/10.1208/s12248-022-00686-1) from the American Association of Pharmaceutical Scientists Workshop
 3. [Sanders et al. 2018](https://www.sciencedirect.com/science/article/pii/S2214753517302097)
 4. [Langlosi et al. 2021](https://onlinelibrary.wiley.com/doi/full/10.1002/edn3.164)
 
