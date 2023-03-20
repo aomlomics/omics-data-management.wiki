@@ -40,7 +40,13 @@ While templates from NCBI provide some information of formatting and support the
 | collection_date | yyyy-mm-dd hh:mm | The time of sampling, either as an instance (single point in time) or interval. In case no exact time is available, the date/time can be right truncated. Examples: 2008-01-23T19:23:10+00:00 (T optional), 2008-01-23T19:23:10 (T optional), 2008-01-23, 2008-01, and 2008; all are ISO8601 compliant except 2008-01 and 2008. Date range may also be specified: 2007-2008 or 02/2011-04/2011. | FALSE |
 | latitude_deg | {decimal degrees} | Latitude where sample was collected. Postive if north of equator, negative if south of equator. Examples: 18.580 and -89.122. | TRUE |
 | longitude_deg | {decimal degrees} | Longitude where sample was collected. Positive if east of prime meridian, negative if west of prime meridian. Examples: 40.743 and -10.530. | TRUE |
-
+| study_objective | {text} |Provide reason for conducting molecular analyses. Examples: Single species qPCR assay to survey North Pacific Hake. | TRUE |
+| sample_depth | {meters} | Depth of sample collection where 0 is the surface. Examples: 0 and 10 | TRUE |
+| sites | {text} | physical places where samples have been collectively; should be relatively independent of each other. Examples: Cape_Elizabeth or Miami_Harbor. | TRUE |
+| Stations | {text} | spatially distinct sampling locations within a site (i.e. spatial replicates). Examples: Station_1:Cape_Elizabeth or Station_2:Miami_Harbor | TRUE |
+| field_sample_replicates | {text} | also known as biological replicates are separate sample units collected as close as possible to the same point in space and time, stored in separate containers, and analyzed independently. Examples: field_sample_1 & field_sample_2 | TRUE |
+| technical_replicates | {text} | distinct reactions from the same DNA extract analyzed independently. Examples: technical_replicate_1 & technical_replicate_2 | TRUE |
+| filter_replicates | {text} | splits of filters (e.g. half of a filter) that are tested separately. Examples: filter_replicate_1 & filter_replicate_2 | TRUE |
 ## Refining metadata to a standard
 
 Standardizing the format of your metadata can both facilitate sharing of your results with others and improve identification of errors within your own metadata. Having a method-specific template Google Sheet or Excel file for metadata that you use across all similar studies can be very helpful. This template should include a second sheet or file with a "data dictionary" defining the desired attribute columns and formats. Refining your metadata to a standard has benefits for internal use, publication, and repository submission. Refined metadata should have the following characteristics:
