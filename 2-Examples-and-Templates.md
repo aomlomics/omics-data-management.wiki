@@ -19,7 +19,7 @@ NCBI provides a [useful link](https://submit.ncbi.nlm.nih.gov/biosample/template
 | cultured bacteria or archaea | Use for cultured bacterial or archaeal genomic sequences. | MIGS Cultured Bacterial/Archaeal |
 | viral genome | Use for virus genomic sequences. | MIGS Viral |
 | eukaryotic genome | Use for eukaryotic genomic sequences. | MIGS Eukaryotic |
-| qPCR/ddPCR/rt-PCR | Use for any type of real time PCR, quantitative PCR (qPCR), or digital PCR. | MIQE, RDML, & dMIQE |
+| qPCR or ddPCR or rt-PCR | Use for any type of real time PCR, quantitative PCR (qPCR), or digital PCR. | MIQE, RDML, & dMIQE |
 
 For most NOAA 'Omics projects, the `water` or `sediment` environmental packages will be appropriate.
 
@@ -42,7 +42,7 @@ Sequencing projects generated without high-throughput sequencing (e.g., single g
 
 For NOAA Omics projects that generate biological data other than DNA/RNA sequencing:
 
-* **Targeted quantitative surveys (qPCR, ddPCR, rt-PCR)**
+## Targeted quantitative surveys (qPCR, ddPCR, rt-PCR)
 
 Projects generated with real time PCR, qPCR, or dPCR and can use the Minimum Information for Publication of Quantitative Real-Time PCR Experiments (MIQE) [Real-time PCR Data Markup Language (RDML) template](https://rdml.org/index.html).
 
@@ -58,14 +58,17 @@ Management of Aquatic Invasive Species and Species at Risk from the Canadian Sci
 MIQE Checklist
 All essential information (E) must be submitted with the manuscript. Desirable information (D) should be submitted if available. If primers are from RTPrimerDB, information on qPCR target, oligonucleotides, protocols, and validation is available from that source.
 
+### EXPERIMENTAL DESIGN
 ITEM TO   CHECK | IMPORTANCE
 -- | --
-EXPERIMENTAL   DESIGN |  
 Definition of   experimental and control  groups | E
 Number within   each group | E
 Assay carried   out by core lab or investigator's lab? | D
 Acknowledgement   of authors' contributions | D
-SAMPLE |  
+
+### SAMPLE  
+ITEM TO   CHECK | IMPORTANCE
+-- | --
 Description | E
 Volume/mass of sample processed | D
 Microdissection or macrodissection | E
@@ -73,7 +76,10 @@ Processing   procedure | E
 If frozen - how and how quickly? | E
 If fixed - with what, how quickly? | E
 Sample storage   conditions and duration (especially for FFPE samples) | E
-NUCLEIC ACID   EXTRACTION |  
+
+### NUCLEIC ACID EXTRACTION
+ITEM TO   CHECK | IMPORTANCE
+-- | --
 Procedure   and/or instrumentation | E
 Name of kit and details of any   modifications | E
 Source of additional reagents used | D
@@ -87,7 +93,10 @@ RNA integrity   method/instrument | E
 RIN/RQI or Cq of 3' and 5'   transcripts | E
 Electrophoresis traces | D
 Inhibition testing (Cq dilutions, spike or   other) | E
-REVERSE   TRANSCRIPTION |  
+
+### REVERSE   TRANSCRIPTION
+ITEM TO   CHECK | IMPORTANCE
+-- | --
 Complete   reaction conditions | E
 Amount of RNA and reaction volume | E
 Priming oligonucleotide (if using GSP)   and concentration | E
@@ -96,7 +105,10 @@ Temperature and time | E
 Manufacturer of reagents and catalogue   numbers | D
 Cqs with and   without RT | D*
 Storage   conditions of cDNA | D
-qPCR TARGET   INFORMATION |  
+
+### qPCR TARGET   INFORMATION
+ITEM TO   CHECK | IMPORTANCE
+-- | --
 If multiplex,   efficiency and LOD of each assay. | E
 Sequence   accession number | E
 Location of   amplicon | D
@@ -107,14 +119,20 @@ Sequence alignment | D
 Secondary structure analysis of amplicon | D
 Location of   each primer by exon or intron (if applicable) | E
 What splice variants are targeted? | E
-qPCR   OLIGONUCLEOTIDES |  
+
+### qPCR   OLIGONUCLEOTIDES
+ITEM TO   CHECK | IMPORTANCE
+-- | --
 Primer   sequences | E
 RTPrimerDB   Identification Number | D
 Probe   sequences | D**
 Location and   identity of any modifications | E
 Manufacturer   of oligonucleotides | D
 Purification   method | D
-qPCR PROTOCOL |  
+
+###qPCR PROTOCOL
+ITEM TO   CHECK | IMPORTANCE
+-- | --
 Complete   reaction conditions | E
 Reaction volume and amount of cDNA/DNA | E
 Primer, (probe), Mg++ and dNTP   concentrations | E
@@ -126,7 +144,10 @@ Manufacturer   of plates/tubes and catalog number | D
 Complete   thermocycling parameters | E
 Reaction setup   (manual/robotic) | D
 Manufacturer   of qPCR instrument | E
-qPCR   VALIDATION |  
+
+### qPCR   VALIDATION
+ITEM TO   CHECK | IMPORTANCE
+-- | --
 Evidence of   optimisation (from gradients) | D
 Specificity   (gel, sequence,  melt, or digest) | E
 For SYBR Green   I, Cq of the NTC | E
@@ -139,7 +160,10 @@ Cq variation at lower limit | E
 Confidence intervals throughout range | D
 Evidence for   limit of detection | E
 If multiplex,   efficiency and LOD of each assay. | E
-DATA ANALYSIS |  
+
+### DATA ANALYSIS
+ITEM TO   CHECK | IMPORTANCE
+-- | -- 
 qPCR analysis   program (source, version) | E
 Cq method determination | E
 Outlier identification and disposition | E
