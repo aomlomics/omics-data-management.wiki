@@ -13,8 +13,8 @@ Information about the primary sample: when it was collected (e.g., date and time
 ### Experimental metadata
 
 * Preparation metadata: how samples were extracted, how samples were sequenced; this is specified by the MIxS 
-* Data processing/analysis metadata: includes both primary 
-* Feature metadata: ID number, sequence, taxonomy (multiple)
+* Data processing/analysis metadata: data about processing from raw sequences to desired outputs (e.g., sequence properties, software versions, processing parameters    
+* Feature metadata: ID number, assembled sequences, assigned taxonomy/function 
 
 ## Recording metadata
 
