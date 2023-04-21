@@ -23,19 +23,27 @@ The **FAIR data principles** were defined in the 2016 *Scientific Data* paper [T
 ## Findable & Accessible
 
 ### How to find NOAA and other data, and how to make your data findable (keywords, persistent identifiers, cross-listing)
-* List of keywords to include with 'Omics studies:
+* List of keywords to include with 'Omics studies: [add controlled Omics vocab list here]
 * Register for an [ORCiD](https://data.gov/developers/blog/primer-machine-readability-online-documents-and-data/index.html), which links all of your research works to a persistent and unique identifier.
-* Cross-list publications and other research material on platforms like [ResearchGate](https://www.researchgate.net/) and [Biorxiv](https://www.biorxiv.org/)
+* Cross-list publications and other research material on platforms like [ResearchGate](https://www.researchgate.net/) and [Biorxiv](https://www.biorxiv.org/)  
+* Utilize DOIs or accession numbers whenever cross-listing data, metadata, code, and publications. Do not only include a URL!
 
 </br>
 
-### Standard language for publications, timing of publishing
+### Standard language for publications
+
+All raw sequence files associated with this study can be found in the National Center for Biotechnology Information (NCBI) Sequence Read Archive (SRA) under BioProject PRJN####. Environmental and sample metadata is available at NCEI [accession number here]. Processed datasets and analysis scripts generated from this study are available in a Github repository [insert URL here] with the Zenodo DOI [insert DOI here].
 
 </br>
 
 ## Interoperable & Reusable
 
-### Protocols -- fits with interoperable and reusable
+### Licenses
+
+Understand the licenses associated with data when submitted to repositories, and include an appropriate license with provided code.
+[include boilerplate license required for federal employees. Make recommendation for license for other users]
+
+
 </br>
 
 ### Machine readability
@@ -44,7 +52,7 @@ The **FAIR data principles** were defined in the 2016 *Scientific Data* paper [T
 
 </br>
 
-### Government mandates
+## Government mandates
 
 * [White House Executive Order - Making Open and Machine Readable the New Default for Government Information (2013)](https://obamawhitehouse.archives.gov/the-press-office/2013/05/09/executive-order-making-open-and-machine-readable-new-default-government-)
 * [NOAA Plan for Increasing Public Access to Research Results (PARR) (2015)](https://www.glerl.noaa.gov/review2016/reviewer_docs/NOAA_PARR_Plan_v5.04.pdf) (also see [PARR website](https://www.ngdc.noaa.gov/parr.html))
