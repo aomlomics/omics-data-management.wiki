@@ -96,7 +96,4 @@ Feature observation tables and feature metadata | BIOM (HDF5) format (feature ob
 Reference database | FASTA (sequences) and TSV (taxonomy) | [Zenodo](https://zenodo.org/) or [FigShare](https://figshare.com/) or [Dryad](https://datadryad.org/stash)
 Analysis code | Commented code and Jupyter notebooks | GitHub (optionally archived on [Zenodo](https://zenodo.org/) or [FigShare](https://figshare.com/) or [Dryad](https://datadryad.org/stash))
 Figure code   | Commented code for recreating figures (R, etc) | GitHub (optionally archived on [Zenodo](https://zenodo.org/) or [FigShare](https://figshare.com/) or [Dryad](https://datadryad.org/stash))
-
-# Example Data Availability text for publications. 
-
-All raw sequence files associated with this study can be found in the National Center for Biotechnology Information (NCBI) Sequence Read Archive (SRA) under BioProject PRJN####. Environmental and sample metadata is available at NCEI [accession number here]. Processed datasets and analysis scripts generated from this study are available in a Github repository with the Zenodo DOI [insert URL here]. 
+ 
