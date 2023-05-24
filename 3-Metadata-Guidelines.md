@@ -75,7 +75,7 @@ OAR ’Omics projects should make their metadata and non-’omics data (non-“b
 | Laboratory experiment | [NCBI](https://www.ncbi.nlm.nih.gov/sra/docs/submit/#accepted-data)                        |
 | Genome/reference sequencing | [NCBI](https://www.ncbi.nlm.nih.gov/sra/docs/submit/#accepted-data)                  |
 | Non-DNA/RNA data (e.g.: metabolomics, proteomics) | Specialized repository and/or [NCEI](https://www.ncei.noaa.gov/archive) (if environmental), [NCBI](https://www.ncbi.nlm.nih.gov/sra/docs/submit/#accepted-data)  |
-| Coral environmental data | [CoRIS](https://www.coris.noaa.gov/data/supportingdocs.html) with cross-linking to relevant data repository|
+| Coral reef data | [CoRIS](https://www.coris.noaa.gov/data/supportingdocs.html) (via [NCEI](https://www.ncei.noaa.gov/archive), with cross-linking to relevant data repository |
 
 <!--
 Can we submit metadata to BioSample without sequence data?
