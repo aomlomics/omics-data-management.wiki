@@ -66,7 +66,7 @@ A general workflow for transforming and refining metadata:
 
 ## Submitting metadata and environmental data to repositories
 
-OAR ’Omics projects should make their metadata and non-’omics data (non-“big data”) publicly accessible to the appropriate repositories (also see [Table 1](https://github.com/aomlomics/omics-data-management/wiki/1-Omics-Data#repositories)).
+OAR ’Omics projects should make their metadata and non-’omics data (non-“big data”) publicly accessible to the appropriate repositories (also see [Table 1](https://github.com/aomlomics/omics-data-management/wiki/1-Omics-Data#repositories)). Please note that, although NOAA's Coral Reef Information System ([CoRIS](https://www.coris.noaa.gov/data/supportingdocs.html)) is the preferred venue for archiving NOAA-funded coral reef data, all CoRIS submissions are handled by NCEI.
 
 | Project type          | Metadata repositories     | 
 | --------------------- | ------------------------- | 
@@ -75,6 +75,7 @@ OAR ’Omics projects should make their metadata and non-’omics data (non-“b
 | Laboratory experiment | [NCBI](https://www.ncbi.nlm.nih.gov/sra/docs/submit/#accepted-data)                        |
 | Genome/reference sequencing | [NCBI](https://www.ncbi.nlm.nih.gov/sra/docs/submit/#accepted-data)                  |
 | Non-DNA/RNA data (e.g.: metabolomics, proteomics) | Specialized repository and/or [NCEI](https://www.ncei.noaa.gov/archive) (if environmental), [NCBI](https://www.ncbi.nlm.nih.gov/sra/docs/submit/#accepted-data)  |
+| Coral environmental data | [CoRIS](https://www.coris.noaa.gov/data/supportingdocs.html) |
 
 <!--
 Can we submit metadata to BioSample without sequence data?
