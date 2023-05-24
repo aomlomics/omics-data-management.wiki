@@ -1,3 +1,13 @@
+## Key Requirements for Omics Data 
+
+In accordance with the NOAA plan to increase [Public Access to Research Results (PARR)](https://www.glerl.noaa.gov/review2016/reviewer_docs/NOAA_PARR_Plan_v5.04.pdf), NOAA-funded digitally formatted scientific data must be made publicly visible and accessible in a timely manner, in a machine-readable format using non-proprietary standards, and with the metadata necessary to find and properly use the data.  
+
+To meet these requirements for NOAA Omics projects, at **minimum** a data management plan should include:  
+1. Submission of [omics data](https://github.com/aomlomics/omics-data-management/wiki/4-Omics-Data#table-1---data-repositories) to the appropriate public data repository (e.g., NCBI).
+2. Projects including [environmental measurements](https://github.com/aomlomics/omics-data-management/wiki/4-Omics-Data#table-1---data-repositories) (e.g., cruises, mesocosm experiments) must submit metadata and environmental data to [NCEI](https://www.ncei.noaa.gov/). For all projects, relevant metadata and data products not submitted in (#1) should be submitted to the appropriate public archived repository.
+3. Persistent digital object identifiers (DOI) or accession numbers generated in (#1) and (#2) must be [cross-linked](https://github.com/aomlomics/omics-data-management/wiki/4-Omics-Data#archiving-and-cross-linking) so that all data and metadata from a project can be discoverable.  
+4. Fill out a [Data Management Plan template](https://github.com/aomlomics/omics-data-management/wiki/1-Getting-Started#data-management-plan-dmp-templates).
+
 ## Data Management Workflow
 
 A successful data management workflow will contain the following steps:
@@ -12,7 +22,7 @@ A successful data management workflow will contain the following steps:
 
 ## Data Management Plan (DMP) Templates
 
-The [NOAA DMP Template v2.0.1](https://www.fisheries.noaa.gov/inportserve/waf/noaa/nos/orr/dmp/pdf/69133.pdf) has 8 required sections:
+The [NOAA DMP Template v2.0.1](https://nosc.noaa.gov/EDMC/PD.DMP.php) has 8 required sections:
   1. General Description of Data to be Managed
   2. Point of Contact for this Data Management Plan (author or maintainer)
   3. Responsible Party for Data Management -- Who is responsible for ensuring the proper management of the data produced?
