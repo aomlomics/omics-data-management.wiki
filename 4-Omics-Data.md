@@ -6,7 +6,7 @@ Recommended destinations for different data types
 
 ### Table 1 - Data repositories
 
-Suggested formats and destinations repositories for common environmental omics datasets. Please note that, although NOAA's Coral Reef Information System ([CoRIS](https://www.coris.noaa.gov/CoRIS)) is the preferred venue for archiving NOAA-funded coral reef data, all CoRIS submissions are handled by NCEI.
+Suggested formats and destinations repositories for common environmental omics datasets. 
 
 Data type | Data formats (non-exhaustive) | Repository
 -- | -- | --
