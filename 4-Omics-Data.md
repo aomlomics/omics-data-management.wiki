@@ -20,7 +20,7 @@ Genome assemblies | FASTA or SQN file, optional AGP file to orient scaffolds | [
 Quantitative PCR data | Tab-delimited text | [NCEI](https://www.ncei.noaa.gov/archive)
 Mass spectrometry data (metabolomics, proteomics) | Raw mass spectra, MZML, MZID | [ProteomeXChange](https://www.proteomexchange.org/), [Metabolomics Workbench](https://www.metabolomicsworkbench.org/)
 Feature observation tables and feature metadata | BIOM (HDF5) format (feature observation tables), tab-delimited text (feature metadata) | [NCEI](https://www.ncei.noaa.gov/archive) (size permitting), [Zenodo](https://zenodo.org/), or [Figshare](https://figshare.com/)
-Reference database | FASTA (sequences) and TSV (taxonomy) | [Zenodo](https://zenodo.org/) or [FigShare](https://figshare.com/) or [Dryad](https://datadryad.org/stash)
+Reference database | FASTA (sequences) and TSV (taxonomy) | Custom public server with DOIs, or repositories such as [Zenodo](https://zenodo.org/), [FigShare](https://figshare.com/), or [Dryad](https://datadryad.org/stash)
 
 Notes on data formats:
 
