@@ -15,7 +15,7 @@ To meet these requirements, every NOAA Omics project should have a Data Manageme
 A successful data management workflow will contain the following steps:
 
 * **Start early** – Develop your [data management plan](https://github.com/aomlomics/omics-data-management/wiki/2-Data-Management-Plan-Template) (with help from this guide) at the proposal stage.
-* **Identify your data type(s)** – The types of data you generate (e.g., amplicon, metagenomic, proteomic) dictate which standards are available and some of the metadata you'll want to collect (e.g., the sample preparation data).
+* **Identify your data type(s)** – The types of omics data you generate (e.g., amplicon, metagenomic, proteomic) dictate [which standards are available](https://github.com/aomlomics/omics-data-management/wiki/5-Omics-Data-Guidelines) and some of the metadata you'll want to collect (e.g., the sample preparation data).
 * **Identify your environment(s)** – If your samples came from the environment (e.g., seawater) or an environmental system (mesocosm), there are specific parameters you'll want to collect (e.g., temperature, salinity). If your samples are from an experimental system, you'll want to capture your experimental factors and possibly also ambient conditions.
 * **Locate checklists and templates** – Find the relevant [standards, checklists and templates](https://github.com/aomlomics/omics-data-management/wiki/3-Study-Data-Templates) for your data type(s) and environment(s). 
 * **Complete your metadata** – As soon as you have sample or experimental metadata, start recording it in the appropriate format. Make sure to backup original and formatted metadata files.
