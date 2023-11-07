@@ -8,7 +8,7 @@ DMPs can be made at the level of:
 
 The level of a DMP can be determined by how centralized data management is at your institution. For example, if you are a research group with 10 people conducting metabarcoding surveys, and everyone follows the same general workflow for collecting samples, proccessing the data, storing the data, and sharing data externally, then you may only need one DMP plan. However, if each person takes a different approach to any of those steps, then separate DMPs would be preferable. DMPs plans are most useful when they can describe in detail the who, what, where, and how of a data management workflow. 
 
-### Should my DMP also cover non-omics data associated with a project? <!-- omit from toc -->
+### Should my DMP also cover non-omics data associated with a project? <!-- NOTOC -->
 Often, NOAA Omics projects are only part of a much larger research effort including other research groups, for example a research cruise with eDNA sampling and chemical oceanography measurements. In general, we recommend focusing your DMP on the data that you or your group are responsible for from collection to public release. Sometimes these measurements are a critical part of an Omics study and are even included as sample metadata during submission to Omics repositories (eg, NCBI SRA). In this case, describe how you obtain those data from collaboraters and associate it with your Omics samples.
 
 If your collaboraters also have a DMP (which they should!), you can reference their Point of Contact if needed, or provide details on how your data can be associated with their data through persistent digital identifiers.
