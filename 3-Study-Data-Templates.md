@@ -1,7 +1,7 @@
 # NOAA Omics Study Data Templates
 
 A new NOAA Omics study data template was developed based on feedback from NOAA partners at AOML, PMEL, and the NOAA Omics Data and Bioinformatics Supergroup. This template is to facilitate data management of water eDNA survey samples, from project initiation through data submission. For guidance on using the template, checkout the template's `README` page or the [documentation wiki](https://github.com/aomlomics/edna2obis/wiki). Additional templates are in development to cover other data types and environments. If you are interested in developing a NOAA Omics template for your data/environment type, please reach out to katherine.silliman@noaa.gov!
- <-- change this to Read the Docs -->  
+ <!-- change this to Read the Docs -->  
 
 * **[NOAA_MIMARKS.survey.water.template](https://docs.google.com/spreadsheets/d/1fAJxtH_ioIN5Ri7dXe4Lsy8SuImg8NR79MUGSOb1vpk/edit?usp=sharing)**   
 
