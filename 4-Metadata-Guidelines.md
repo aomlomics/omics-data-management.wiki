@@ -70,11 +70,11 @@ A general workflow for transforming and refining metadata:
 
 ## Submitting metadata and environmental data to repositories
 
-OAR ’Omics projects should make their metadata and non-’omics data (non-“big data”) publicly accessible to the appropriate repositories (also see [Table 1](https://github.com/aomlomics/omics-data-management/wiki/1-Omics-Data#repositories)). Please note that, although NOAA's Coral Reef Information System ([CoRIS](https://www.coris.noaa.gov/data/supportingdocs.html)) is the preferred venue for archiving NOAA-funded coral reef data, all CoRIS submissions are handled by NCEI.
+OAR ’Omics projects should make their metadata and non-’omics data (non-“big data”) publicly accessible to the appropriate repositories (also see [Table 1](https://github.com/aomlomics/omics-data-management/wiki/5-Omics-Data-Guidelines#table-1---data-repositories)). Please note that, although NOAA's Coral Reef Information System ([CoRIS](https://www.coris.noaa.gov/data/supportingdocs.html)) is the preferred venue for archiving NOAA-funded coral reef data, all CoRIS submissions are handled by NCEI.
 
 | Project type          | Metadata repositories     | 
 | --------------------- | ------------------------- | 
-| Environmental survey  | [NCEI](https://www.ncei.noaa.gov/archive) & [NCBI](https://www.ncbi.nlm.nih.gov/sra/docs/submit/#accepted-data)               |
+| Environmental survey  | [OBIS/GBIF](https://github.com/aomlomics/omics-data-management/wiki/4-Metadata-Guidelines#submitting-to-biodiversity-repositories-obisgbif) or directly to [NCEI](https://www.ncei.noaa.gov/archive); [NCBI](https://www.ncbi.nlm.nih.gov/sra/docs/submit/#accepted-data)               |
 | Mesocosm experiment   | [NCEI](https://www.ncei.noaa.gov/archive) & [NCBI](https://www.ncbi.nlm.nih.gov/sra/docs/submit/#accepted-data)                 |
 | Laboratory experiment | [NCBI](https://www.ncbi.nlm.nih.gov/sra/docs/submit/#accepted-data)                        |
 | Genome/reference sequencing | [NCBI](https://www.ncbi.nlm.nih.gov/sra/docs/submit/#accepted-data)                  |
@@ -87,11 +87,15 @@ Can we submit metadata to BioSample without sequence data?
 
 ### NCEI
 
-Send metadata and environmental data to the [National Centers for Environmental Information (NCEI)](https://www.ncei.noaa.gov/), generally excluding ’omics data, as these large datasets should be stored in the relevant [long-term data repository](https://github.com/aomlomics/omics-data-management/wiki/1-Omics-Data#repositories) and linked from NCEI to those records with persistent identifiers. Although NCEI can curate ’omics datasets smaller than 20 GB (i.e., most proteomic and metabolomic datasets), it does not permit the critically important interactive querying feature that is integral to all ’omics-tailored data repositories and so should not be the lone repository for ’omics data. We highly recommend submitting metabarcoding ASV tables to OBIS/GBIF (see next section).
+Send metadata and environmental data to the [National Centers for Environmental Information (NCEI)](https://www.ncei.noaa.gov/), generally excluding ’omics data, as these large datasets should be stored in the relevant [long-term data repository](https://github.com/aomlomics/omics-data-management/wiki/5-Omics-Data-Guidelines#table-1---data-repositories) and linked from NCEI to those records with persistent identifiers. Although NCEI can curate ’omics datasets smaller than 20 GB (i.e., most proteomic and metabolomic datasets), it does not permit the critically important interactive querying feature that is integral to all ’omics-tailored data repositories and so should not be the lone repository for ’omics data. We highly recommend submitting metabarcoding ASV tables to OBIS/GBIF (see next section).
 
 ### Submitting to biodiversity repositories (OBIS/GBIF)
 
-[GBIF](https://www.gbif.org/) and [OBIS](https://obis.org/) are global repositories of biodiversity data, and are actively interested in expanding access to eDNA observations. OBIS has the benefit of submitting data to NCEI for you. NOAA Omics has developed a Python workflow for preparing data for submission to OBIS/GBIF, called [edna2obis](https://github.com/aomlomics/edna2obis). For general guidance on preparing data for OBIS/GBIF, check out the guide entitled "[Publishing DNA-derived data through biodiversity data platforms](https://docs.gbif.org/publishing-dna-derived-data/en/)."
+[GBIF](https://www.gbif.org/) and [OBIS](https://obis.org/) are global repositories of biodiversity data, and are actively interested in expanding access to eDNA observations. OBIS has the benefit of submitting data to NCEI for you. 
+
+NOAA Omics has developed a Python workflow for preparing data for submission to OBIS/GBIF, called [edna2obis](https://github.com/aomlomics/edna2obis). 
+
+For general guidance on preparing data for OBIS/GBIF, check out the guide entitled "[Publishing DNA-derived data through biodiversity data platforms](https://docs.gbif.org/publishing-dna-derived-data/en/)."
 
 OBIS also has a free self-paced [course](https://oceanexpert.org/event/3983) for preparing and submitting data, including a module on DNA-derived data.
 
@@ -101,14 +105,13 @@ OBIS also has a free self-paced [course](https://oceanexpert.org/event/3983) for
 * Coral and coral reef data should be sent to NCEI, where it will then be posted on NCEI and referenced/cross-listed by NOAA’s [Coral Reef Information System (CoRIS)](https://www.coris.noaa.gov/).
 * [Earth Science Information Partners (ESIP)](https://www.esipfed.org/esip-endorsed) Biological Data Standards.  
 * [International Organization for Standardization (ISO)](https://www.iso.org/) standards with guidance from NOAA’s [National Geophysical Data Center (NGDC)](https://www.ngdc.noaa.gov/wiki/index.php/MI_Metadata).
-* Biodiversity data: GBIF, OBIS [(see guide)](https://docs.gbif.org/publishing-dna-derived-data/1.0/en/)
 
 ### Metadata standards
 
 Environmental metadata should be formatted according to one or more of the following standards: 
 * General ’omics projects: [Genomics Standards Consortium (GSC) Minimum Information about any (x) Sequence (MIxS)](https://gensc.org/mixs/).
 * OAP-funded projects: [Ocean Acidification Data Stewardship (OADS)](https://www.ncei.noaa.gov/products/ocean-acidification-data-stewardship) metadata guidelines.
-* Water samples (AOML standard): [Metadata Guide - Water](https://docs.google.com/document/d/1SHdzxy-Snh0QxIBS1ucXna3oZLHYSxwbXQDBWCneaGA/edit#)
+* Water samples (NOAA Omics standard): [Study Data template - Water](hhttps://docs.google.com/spreadsheets/d/1YBXFU9PuMqm7IT1tp0LTxQ1v2j0tlCWFnhSpy-EBwPw/edit?usp=sharing)
 * Additional guidance from [ENA](https://ena-docs.readthedocs.io/) (European Nucleotide Archive), including [The ENA Metadata Model — ENA Training Modules 1 documentation](https://ena-docs.readthedocs.io/en/latest/submit/general-guide/metadata.html) and [Reporting Missing Values — ENA Training Modules 1 documentation](https://ena-docs.readthedocs.io/en/latest/submit/samples/missing-values.html). 
 
 ### Timing of submission
