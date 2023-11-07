@@ -1,11 +1,13 @@
+Use the Table of Contents on the right to navigate to relevant sections for your 'omics data types!
+
 # NOAA Omics Study Data Templates
 
-A new NOAA Omics study data template was developed based on feedback from NOAA partners at AOML, PMEL, and the NOAA Omics Data and Bioinformatics Supergroup. This template is to facilitate data management of water eDNA survey samples, from project initiation through data submission. For guidance on using the template, checkout the template's `README` page or the [documentation wiki](https://github.com/aomlomics/edna2obis/wiki). Additional templates are in development to cover other data types and environments. If you are interested in developing a NOAA Omics template for your data/environment type, please reach out to katherine.silliman@noaa.gov!
+A new NOAA Omics study data template was developed based on feedback from NOAA partners at AOML, PMEL, and the NOAA Omics Data and Bioinformatics Supergroup. This template incorporates data standards from [MIxS](https://github.com/aomlomics/omics-data-management/wiki/3-Study-Data-Templates#sample-metadata-templates), [Darwin Core](https://dwc.tdwg.org/terms/), and custom recommended NOAA fields to facilitate data management of water eDNA survey samples, from project initiation through data submission. For guidance on using the template, check out the template's `README` page or the [documentation wiki](https://github.com/aomlomics/edna2obis/wiki). Additional templates are in development to cover other data types and environments. If you are interested in developing a NOAA Omics template for your data/environment type, please reach out to katherine.silliman@noaa.gov!
  <!-- change this to Read the Docs -->  
 
 * **[NOAA_MIMARKS.survey.water.template](https://docs.google.com/spreadsheets/d/1fAJxtH_ioIN5Ri7dXe4Lsy8SuImg8NR79MUGSOb1vpk/edit?usp=sharing)**   
 
-# DNA/RNA sequence data
+# Templates for DNA/RNA sequence data
 
 **While the templates below provide some information on metadata formatting and support the minimum metadata required for submission to NCBI, we provide additional formatting guidance and recommended custom metadata fields on the [Metadata Guidelines page](https://github.com/aomlomics/omics-data-management/wiki/4-Metadata-Guidelines#metadata-formats-and-custom-fields).**
 
@@ -15,8 +17,8 @@ Genomic Standards Consortium (GSC) Minimal Information about any (x) Sequence (M
 
 Metadata input templates:
 
-* NCBI provides a [useful link](https://submit.ncbi.nlm.nih.gov/biosample/template/) to download MIxS sample metadata templates based on your sequence data type and sample environment (known as 'packages'). These templates will be appropriate for the majority of NOAA 'Omics projects that generate DNA/RNA sequence data, and can be used to **generate NCBI BioSamples**. 
-* The National Microbiome Data Collaborative (NMDC) maintains the [NMDC Submission Portal]() that allows inputing metadata with real-time validation. The submission portal supports several different community standards, such as the MIxS standard from GSC, the PROV standard for provenance metadata, the Proteomics Standards Initiative (PSI) standards for metaproteomics, and the Metabolomics Standards Initiative (MSI) standards for metabolomics. 
+* NCBI provides a [useful link](https://submit.ncbi.nlm.nih.gov/biosample/template/) to download MIxS sample metadata templates based on your sequence data type and sample environment (known as 'packages'). These templates will be appropriate for the majority of NOAA 'Omics projects that generate DNA/RNA sequence data, and can be used to **generate NCBI BioSamples**. The [NOAA Omics study data template](https://docs.google.com/spreadsheets/d/1fAJxtH_ioIN5Ri7dXe4Lsy8SuImg8NR79MUGSOb1vpk/edit?usp=sharing) includes a `sample_data' sheet that can be used for submission to NCBI BioSample.
+* The National Microbiome Data Collaborative (NMDC) maintains the [NMDC Submission Portal](https://data.microbiomedata.org/submission/home) that allows inputing metadata with real-time validation. The submission portal supports several different community standards, such as the MIxS standard from GSC, the PROV standard for provenance metadata, the Proteomics Standards Initiative (PSI) standards for metaproteomics, and the Metabolomics Standards Initiative (MSI) standards for metabolomics. 
 
 A guide to choosing the right metadata package given your 'omics data type is below:  
 
@@ -41,7 +43,7 @@ For most NOAA 'Omics projects, the `water` or `sediment` environmental packages 
 
 Preparation metadata is directly related to the preparation of the biomaterial undergoing the 'omics assay and the process of performing the assay. A primary sample could be split (aliquoted) and processed through multiple preparation methods; therefore, there could be multiple sets of preparation metadata for a single set of samples.  
 
-NCBI repositories (e.g., SRA, GenBank) provide some templates for the minimum required preparation metadata, while in other cases they require interactive user input. We recommend submitting your sample metadata and generating BioSample accession IDs first, although you can do both steps at the same time. **Recommend creating our own example spreadsheet for prep metadata**
+NCBI repositories (e.g., SRA, GenBank) provide some templates for the minimum required preparation metadata, while in other cases they require interactive user input. We recommend submitting your sample metadata and generating BioSample accession IDs first, although you can do both steps at the same time. The [NOAA Omics study data template](https://docs.google.com/spreadsheets/d/1fAJxtH_ioIN5Ri7dXe4Lsy8SuImg8NR79MUGSOb1vpk/edit?usp=sharing) includes a `prep_data' sheet that can be used for submission to NCBI SRA.
 
 **High-throughput sequencing data (SRA)**
 
@@ -79,8 +81,6 @@ Management of Aquatic Invasive Species and Species at Risk from the Canadian Sci
 
 **Other options for repositories, as well as general data submission [guidelines](http://www.proteomexchange.org/docs/guidelines_px.pdf) can be found on the ([ProteomeXchange](https://www.proteomexchange.org/)) website.**
 
-
-
 * Metabolomics  
 
 | Sample Data | Required? | Definition or Example | Recommended Format | Repository |
@@ -90,7 +90,8 @@ Management of Aquatic Invasive Species and Species at Risk from the Canadian Sci
 
 # Submitting processed omics data
 
-If your 'omics data is processed using bioinformatics, the resulting file(s) from those analyses should also be archived. Below are suggested formats and destinations repositories for common environmental 'omics datasets. Please note that, although NOAA's Coral Reef Information System ([CoRIS](https://www.coris.noaa.gov/CoRIS)) is the preferred venue for archiving NOAA-funded coral reef data, all CoRIS submissions are handled by NCEI.
+If your 'omics data is processed using bioinformatics, the resulting file(s) from those analyses should also be archived. Below are suggested formats and destinations repositories for common environmental 'omics datasets.  
+
 
 **Table 2.** Suggested formats and destinations repositories for common environmental omics datasets. Please note that, although NOAA's Coral Reef Information System ([CoRIS](https://www.coris.noaa.gov/CoRIS)) is the preferred venue for archiving NOAA-funded coral reef data, all CoRIS submissions are handled by NCEI.
 
@@ -98,7 +99,7 @@ Data type | Data formats (non-exhaustive) | Repository
 -- | -- | --
 DNA reference sequences | GenBank format | [NCBI GenBank](https://www.ncbi.nlm.nih.gov/genbank/submit/)
 DNA sequence data (amplicon, metagenomic, RAD-Seq) | Raw FASTQ | [NCBI SRA](https://www.ncbi.nlm.nih.gov/sra/docs/submit/)
-Amplicon Sequence Variants | Reference FASTA | [NCEI](https://www.ncei.noaa.gov/archive)
+Amplicon Sequence Variants | Reference FASTA | [GBIF/OBIS](https://github.com/aomlomics/edna2obis), or directly to NCEI](https://www.ncei.noaa.gov/archive)
 RNA sequence data (RNA-Seq) | Raw FASTQ | [NCBI SRA](https://www.ncbi.nlm.nih.gov/sra/docs/submit/)
 Functional genomics data (quantitative gene expression, ChIP-Seq, HiC-seq, methylation seq) | Metadata, processed data (e.g., raw read counts), SRA accessions| [NCBI GEO](https://www.ncbi.nlm.nih.gov/geo/info/submission.html)
 RNA transcript assemblies | FASTA or SQN file | [NCBI TSA](https://www.ncbi.nlm.nih.gov/genbank/tsa/)
@@ -106,8 +107,11 @@ Genome assemblies | FASTA or SQN file, optional AGP file to orient scaffolds | [
 Quantitative PCR data | Tab-delimited text | [NCEI](https://www.ncei.noaa.gov/archive)
 Mass spectrometry data (metabolomics, proteomics) | Raw mass spectra, MZML, MZID | [ProteomeXChange](https://www.proteomexchange.org/), [Metabolomics Workbench](https://www.metabolomicsworkbench.org/)
 Coral reef data | Tab-delimited text, HDF, or netCDF (less preferable) | [CoRIS](https://www.coris.noaa.gov/CoRIS) (via [NCEI](https://www.ncei.noaa.gov/archive))
-Feature observation tables and feature metadata | BIOM (HDF5) format (feature observation tables), tab-delimited text (feature metadata) | [NCEI](https://www.ncei.noaa.gov/archive) (size permitting), [Zenodo](https://zenodo.org/), or [Figshare](https://figshare.com/)
+Feature observation tables and feature metadata | BIOM (HDF5) format (feature observation tables), tab-delimited text (feature metadata) | GBIF/OBIS](https://github.com/aomlomics/edna2obis) or directly to [NCEI](https://www.ncei.noaa.gov/archive)(https://www.ncei.noaa.gov/archive) (size permitting), [Zenodo](https://zenodo.org/), or [Figshare](https://figshare.com/)
 Reference database | FASTA (sequences) and TSV (taxonomy) | [Zenodo](https://zenodo.org/) or [FigShare](https://figshare.com/) or [Dryad](https://datadryad.org/stash)
 Analysis code | Commented code and Jupyter notebooks | GitHub (optionally archived on [Zenodo](https://zenodo.org/) or [FigShare](https://figshare.com/) or [Dryad](https://datadryad.org/stash))
 Figure code   | Commented code for recreating figures (R, etc) | GitHub (optionally archived on [Zenodo](https://zenodo.org/) or [FigShare](https://figshare.com/) or [Dryad](https://datadryad.org/stash))
- 
+
+## Submitting metabarcoding data to OBIS/GBIF
+
+[GBIF](https://www.gbif.org/) and [OBIS](https://obis.org/) are pu
