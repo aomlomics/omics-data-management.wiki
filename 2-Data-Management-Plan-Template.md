@@ -8,7 +8,7 @@ DMPs can be made at the level of:
 
 The level of a DMP can be determined by how centralized data management is at your institution. For example, if you are a research group with 10 people conducting metabarcoding surveys, and everyone follows the same general workflow for collecting samples, proccessing the data, storing the data, and sharing data externally, then you may only need one DMP plan. However, if each person takes a different approach to any of those steps, then separate DMPs would be preferable. DMPs plans are most useful when they can describe in detail the who, what, where, and how of a data management workflow. 
 
-### Should my DMP also cover non-omics data associated with a project?
+### Should my DMP also cover non-omics data associated with a project? <!-- omit from toc -->
 Often, NOAA Omics projects are only part of a much larger research effort including other research groups, for example a research cruise with eDNA sampling and chemical oceanography measurements. In general, we recommend focusing your DMP on the data that you or your group are responsible for from collection to public release. Sometimes these measurements are a critical part of an Omics study and are even included as sample metadata during submission to Omics repositories (eg, NCBI SRA). In this case, describe how you obtain those data from collaboraters and associate it with your Omics samples.
 
 If your collaboraters also have a DMP (which they should!), you can reference their Point of Contact if needed, or provide details on how your data can be associated with their data through persistent digital identifiers.
@@ -61,7 +61,7 @@ This person is often the project or program manager or their designee; someone w
 
 ### 3. Data Management Workflow 
 
-**If you already have detailed, publically accessible documentation on your data management workflow and it hads a persistent DOI or URL you can provide that instead!**
+**If you already have detailed, publicly accessible documentation on your data management workflow and it has a persistent DOI or URL you can provide that instead!**
 
 The data processing workflow is the other critical portion of the DMP. It should be written in either paragraph format or detailed bullet points, focusing on the methods used for data management. Almost all Omics projects will include:
 - biological and/or environmental samples
@@ -76,7 +76,7 @@ A detailed data management workflow should describe how all these elements are b
 - What format is [X]? What data standards are being used (if applicable)?
 - How long will [X] be stored there?
 - How are sample IDs associated with metadata and processed data?
-- Will [X] be publically available? If so, how will access be facilitated and for how long? 
+- Will [X] be publicly available? If so, how will access be facilitated and for how long? 
 
 We have broken this section up into five sections: 
 
@@ -90,9 +90,9 @@ Describe what sample metadata is collected, how it is recorded, where it is stor
 
 ##### 3.3. Processed sample storage and accessibility (eg, extracted DNA, PCRs) 
 
-Describe in brief how samples are processed for omics analysis (e.g., DNA extraction, PCR), how they ae physically stored, and how they are associated with Sample IDs and metadata. Also note how metadata on processing is recorded and stored.
+Describe in brief how samples are processed for omics analysis (e.g., DNA extraction, PCR), how they are physically stored, and how they are associated with Sample IDs and metadata. Also note how metadata on processing is recorded and stored.
 
-Are these materials publically available?
+Are these materials publicly available?
 
 ##### 3.4. Raw and data storage and accessibility 
 
@@ -111,10 +111,10 @@ What format is your analysis metadata (eg, scripts, details on analysis workflow
 Quality control procedures should be applied to the raw data, analyzed results, and the sample metadata prior to make these publically accessible. Examples of quality control procedures: 
 
 - gross error checks for data that fall outside of physically realistic ranges (e.g. impossible data or GPS);
-- peer review (e.g., mtwo people will independently inspect sample metadata for errors) 
+- peer review (e.g., two people will independently inspect sample metadata for errors) 
 - comparisons made with other independent sources of the same measurement;
-- blanks or controls used during molecular processing toidentify contamination
-- filtering of samples or omics data prior to making publically accessible
+- blanks or controls used during molecular processing to identify contamination
+- filtering of samples or omics data prior to making publicly accessible
 
 ### 5. Data Preservation and Protection
 
