@@ -82,7 +82,7 @@ Management of Aquatic Invasive Species and Species at Risk from the Canadian Sci
 
 **Other options for repositories, as well as general data submission [guidelines](http://www.proteomexchange.org/docs/guidelines_px.pdf) can be found on the ([ProteomeXchange](https://www.proteomexchange.org/)) website.**
 
-* Metabolomics  
+## Metabolomics  
 
 | Sample Data | Required? | Definition or Example | Recommended Format | Repository |
 |---|---|---|---|---|
