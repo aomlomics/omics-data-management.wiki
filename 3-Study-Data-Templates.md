@@ -89,7 +89,7 @@ Management of Aquatic Invasive Species and Species at Risk from the Canadian Sci
 |Raw NMR or MS data| Y | *NMR*: can be free induction decay (FID) or fourier transformed (FT) ; Should also include instrument and software versions.| Open Source Formats ([mzML](https://www.psidev.info/mzML), [mzXML](https://sashimi.sourceforge.net/schema_revision/mzXML_2.1/Doc/mzXML_2.1_tutorial.pdf), [CDF](https://cdf.gsfc.nasa.gov/))| [Metabolomics Workbench](https://www.metabolomicsworkbench.org/data/faq.php)|
 |Sequencing Data| N | Whole genome, Amplicon, Transcriptome | [FASTA](https://www.ncbi.nlm.nih.gov/genbank/fastaformat/), [FASTQ](https://www.ncbi.nlm.nih.gov/sra/docs/submitformats/#:~:text=Fastq%20consists%20of%20a%20defline,There%20are%20many%20variations.) | [NCBI SRA](https://www.ncbi.nlm.nih.gov/sra)|
 
-# Submitting processed omics data
+# Formats for processed omics data
 
 If your 'omics data is processed using bioinformatics, the resulting file(s) from those analyses should also be archived. Below are suggested formats and destinations repositories for common environmental 'omics datasets.  
 
